@@ -20,7 +20,7 @@
       ]
     },
     {
-      "years": "Until 2025",
+      "years": "2020 - 2025",
       "role": "Brand, visual and product design",
       "company": "Experiencegift",
       "tag": "Gifting · Travel · Booking",
@@ -38,14 +38,16 @@
       "role": "MSc Digital Design",
       "company": "Hogeschool van Amsterdam",
       "tag": "Amsterdam",
-      "text": "Master's in Digital Design. Luna started here as my Master's project and was later redesigned from the ground up."
+      "text": "Master's in Digital Design. Luna started here as my Master's project and was later redesigned from the ground up.",
+      "highlights": []
     },
     {
       "years": "",
       "role": "BSc Technology of Graphic Arts",
       "company": "Athens University of Applied Sciences",
       "tag": "Athens",
-      "text": "Bachelor's in the Technology of Graphic Arts, the foundation for my work in print, packaging and brand identity."
+      "text": "Bachelor's in the Technology of Graphic Arts, the foundation for my work in print, packaging and brand identity.",
+      "highlights": []
     }
   ],
   "capabilities": [
