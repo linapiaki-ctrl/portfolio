@@ -1,0 +1,1695 @@
+{
+ "projects": [
+  {
+   "id": "stayform",
+   "title": "Stayform",
+   "subtitle": "Hotel guest app",
+   "featured": true,
+   "cover": "img/stayform/cover.jpg",
+   "summary": "A white label guest companion for luxury properties. Designed for seamless stays, exclusive offers and unforgettable experiences, reskinned per brand in minutes.",
+   "tags": [
+    "Product and UI design",
+    "Design system",
+    "Full UX flow",
+    "2026"
+   ],
+   "intro": "A white label guest app that every hotel can make its own.",
+   "meta": [
+    {
+     "label": "Role",
+     "value": "Product and UI design"
+    },
+    {
+     "label": "Scope",
+     "value": "Design system, full UX flow"
+    },
+    {
+     "label": "Timeline",
+     "value": "16 weeks"
+    },
+    {
+     "label": "Platform",
+     "value": "iOS and Android"
+    },
+    {
+     "label": "Year",
+     "value": "2026"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "brand",
+     "label": "Identity",
+     "src": "img/stayform/logo.svg",
+     "caption": "The Stayform logo, drawn straight from the original vector."
+    },
+    {
+     "type": "statement",
+     "label": "Overview",
+     "lead": "Hotels don't want another app.",
+     "accent": "They want theirs.",
+     "text": "Stayform's proposition is a production grade guest experience that arrives already wearing the property's identity. One product, one codebase, reskinned per property in an afternoon. Shown here in the flagship theme for Aurelia Hotels and Resorts, a fictional brand."
+    },
+    {
+     "type": "brief",
+     "label": "The brief",
+     "items": [
+      {
+       "title": "The problem",
+       "text": "Guests juggle email confirmations, printed directories and a front desk queue. Hotel groups, meanwhile, maintain a separate app per brand: expensive, inconsistent and rarely updated."
+      },
+      {
+       "title": "Design principles",
+       "text": "Photography leads, chrome recedes. Light interface type over full bleed imagery, one accent color reserved for commerce, and never more than two taps to anything a guest needs on property."
+      },
+      {
+       "title": "Scope",
+       "text": "22 core screens, a themable token layer with four reference skins, and a component set covering cards, filter chips, hero headers, timeline lists and the digital key state machine."
+      }
+     ]
+    },
+    {
+     "type": "personas",
+     "label": "Who it serves",
+     "title": "Three people, one product",
+     "items": [
+      {
+       "title": "The property",
+       "text": "Wants an app that looks like their brand, not a vendor's, and wants it live this season."
+      },
+      {
+       "title": "The guest",
+       "text": "Wants the room key, the restaurant booking and the beach shuttle without downloading four things."
+      },
+      {
+       "title": "The vendor",
+       "text": "Wants to ship one codebase and configure it, not maintain forty forks of the same product."
+      }
+     ]
+    },
+    {
+     "type": "timeline",
+     "label": "Scope of work",
+     "title": "From hospitality research to a flexible guest experience",
+     "weeks": 16,
+     "phases": [
+      "Discover",
+      "Define",
+      "Design",
+      "Validate",
+      "Deliver"
+     ],
+     "items": [
+      {
+       "title": "Research and hospitality audit",
+       "start": 0,
+       "end": 5.4,
+       "note": "3 weeks"
+      },
+      {
+       "title": "Product strategy",
+       "start": 1.4,
+       "end": 7.2,
+       "note": "3 weeks"
+      },
+      {
+       "title": "User flows and information architecture",
+       "start": 3.3,
+       "end": 9.6,
+       "note": "3 weeks"
+      },
+      {
+       "title": "Wireframes",
+       "start": 4.7,
+       "end": 10,
+       "note": "4 weeks"
+      },
+      {
+       "title": "Brand and design system",
+       "start": 6.4,
+       "end": 12.4,
+       "note": "4 weeks"
+      },
+      {
+       "title": "UI design",
+       "start": 8.1,
+       "end": 12.6,
+       "note": "5 weeks"
+      },
+      {
+       "title": "Prototype and validation",
+       "start": 10.4,
+       "end": 16,
+       "note": "3 weeks"
+      }
+     ]
+    },
+    {
+     "type": "wireframes",
+     "label": "Process",
+     "title": "From wireframes to experience",
+     "text": "Low fidelity wireframes set the information architecture, interaction patterns and core user flows, creating a solid foundation before the visual design system was applied. Scroll to watch each screen come to life.",
+     "screens": [
+      {
+       "id": "welcome",
+       "title": "Welcome",
+       "wire": "img/stayform/wire/welcome.jpg",
+       "ui": "img/stayform/screens/welcome.jpg"
+      },
+      {
+       "id": "signin",
+       "title": "Sign in",
+       "wire": "img/stayform/wire/signin.jpg",
+       "ui": "img/stayform/screens/signin.jpg"
+      },
+      {
+       "id": "home",
+       "title": "Home",
+       "wire": "img/stayform/wire/home.jpg",
+       "ui": "img/stayform/screens/home.jpg"
+      },
+      {
+       "id": "stay",
+       "title": "Your stay",
+       "wire": "img/stayform/wire/stay.jpg",
+       "ui": "img/stayform/screens/stay.jpg"
+      },
+      {
+       "id": "rooms",
+       "title": "Rooms and suites",
+       "wire": "img/stayform/wire/rooms.jpg",
+       "ui": "img/stayform/screens/rooms.jpg"
+      },
+      {
+       "id": "explore",
+       "title": "Explore nearby",
+       "wire": "img/stayform/wire/explore.jpg",
+       "ui": "img/stayform/screens/explore.jpg"
+      }
+     ]
+    },
+    {
+     "type": "features",
+     "items": [
+      {
+       "icon": "crown",
+       "title": "Elevate your stay"
+      },
+      {
+       "icon": "compass",
+       "title": "Discover more"
+      },
+      {
+       "icon": "tag",
+       "title": "Exclusive offers"
+      },
+      {
+       "icon": "user",
+       "title": "Personalized experience"
+      },
+      {
+       "icon": "wifi",
+       "title": "Always connected"
+      }
+     ]
+    },
+    {
+     "type": "prototype",
+     "label": "Prototype",
+     "title": "Walk through the guest journey",
+     "text": "These are the real screens from the Figma file, wired up like a prototype. Tap the screen to move through the app, or jump to any screen from the list.",
+     "screens": [
+      {
+       "id": "welcome",
+       "title": "Welcome",
+       "note": "Full bleed property hero",
+       "group": "Arrive",
+       "src": "img/stayform/screens/welcome.jpg",
+       "spots": [
+        {
+         "x": 8,
+         "y": 81,
+         "w": 84,
+         "h": 9,
+         "to": "signin"
+        }
+       ]
+      },
+      {
+       "id": "signin",
+       "title": "Sign in",
+       "note": "Booking reference lookup",
+       "group": "Arrive",
+       "src": "img/stayform/screens/signin.jpg",
+       "spots": [
+        {
+         "x": 8,
+         "y": 75,
+         "w": 84,
+         "h": 8,
+         "to": "home"
+        },
+        {
+         "x": 8,
+         "y": 84,
+         "w": 84,
+         "h": 7,
+         "to": "home"
+        }
+       ]
+      },
+      {
+       "id": "home",
+       "title": "Home",
+       "note": "Service hub and live stay",
+       "group": "Stay",
+       "src": "img/stayform/screens/home.jpg",
+       "spots": [
+        {
+         "x": 8,
+         "y": 19,
+         "w": 84,
+         "h": 11,
+         "to": "stay"
+        },
+        {
+         "x": 8,
+         "y": 37.5,
+         "w": 40,
+         "h": 12.5,
+         "to": "rooms"
+        },
+        {
+         "x": 51,
+         "y": 37.5,
+         "w": 40,
+         "h": 12.5,
+         "to": "offers"
+        },
+        {
+         "x": 8,
+         "y": 51.5,
+         "w": 40,
+         "h": 12.5,
+         "to": "dining"
+        },
+        {
+         "x": 51,
+         "y": 51.5,
+         "w": 40,
+         "h": 12.5,
+         "to": "wellness"
+        },
+        {
+         "x": 8,
+         "y": 65.5,
+         "w": 40,
+         "h": 12.5,
+         "to": "beaches"
+        },
+        {
+         "x": 51,
+         "y": 65.5,
+         "w": 40,
+         "h": 12.5,
+         "to": "explore"
+        },
+        {
+         "x": 8,
+         "y": 80.5,
+         "w": 84,
+         "h": 7.5,
+         "to": "concierge"
+        },
+        {
+         "x": 5,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "home"
+        },
+        {
+         "x": 23,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "concierge"
+        },
+        {
+         "x": 41,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "key"
+        },
+        {
+         "x": 59,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "offers"
+        },
+        {
+         "x": 77,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "stay"
+        }
+       ]
+      },
+      {
+       "id": "stay",
+       "title": "Your stay",
+       "note": "Reservation detail",
+       "group": "Stay",
+       "src": "img/stayform/screens/stay.jpg",
+       "spots": [
+        {
+         "x": 2,
+         "y": 7,
+         "w": 20,
+         "h": 8,
+         "to": "home"
+        },
+        {
+         "x": 8,
+         "y": 23.5,
+         "w": 84,
+         "h": 25.5,
+         "to": "room"
+        },
+        {
+         "x": 5,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "home"
+        },
+        {
+         "x": 23,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "concierge"
+        },
+        {
+         "x": 41,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "key"
+        },
+        {
+         "x": 59,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "offers"
+        },
+        {
+         "x": 77,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "stay"
+        }
+       ]
+      },
+      {
+       "id": "key",
+       "title": "Digital key",
+       "note": "Tap to unlock your room",
+       "group": "Stay",
+       "src": "img/stayform/screens/key.jpg",
+       "spots": [
+        {
+         "x": 2,
+         "y": 7,
+         "w": 20,
+         "h": 8,
+         "to": "home"
+        },
+        {
+         "x": 14,
+         "y": 59.5,
+         "w": 73,
+         "h": 6.2,
+         "act": "unlock"
+        },
+        {
+         "x": 5,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "home"
+        },
+        {
+         "x": 23,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "concierge"
+        },
+        {
+         "x": 41,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "key"
+        },
+        {
+         "x": 59,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "offers"
+        },
+        {
+         "x": 77,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "stay"
+        }
+       ]
+      },
+      {
+       "id": "rooms",
+       "title": "Rooms and suites",
+       "note": "Filterable inventory",
+       "group": "Book",
+       "src": "img/stayform/screens/rooms.jpg",
+       "spots": [
+        {
+         "x": 2,
+         "y": 7,
+         "w": 20,
+         "h": 8,
+         "to": "home"
+        },
+        {
+         "x": 8,
+         "y": 26.5,
+         "w": 84,
+         "h": 24.5,
+         "to": "room"
+        },
+        {
+         "x": 5,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "home"
+        },
+        {
+         "x": 23,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "concierge"
+        },
+        {
+         "x": 41,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "key"
+        },
+        {
+         "x": 59,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "offers"
+        },
+        {
+         "x": 77,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "stay"
+        }
+       ]
+      },
+      {
+       "id": "room",
+       "title": "Room detail",
+       "note": "Amenities and pinned booking button",
+       "group": "Book",
+       "src": "img/stayform/screens/room.jpg",
+       "spots": [
+        {
+         "x": 2,
+         "y": 7,
+         "w": 20,
+         "h": 8,
+         "to": "rooms"
+        },
+        {
+         "x": 52,
+         "y": 89,
+         "w": 40,
+         "h": 8,
+         "act": "reserve"
+        }
+       ]
+      },
+      {
+       "id": "dining",
+       "title": "Dining",
+       "note": "Venues and sittings",
+       "group": "Book",
+       "src": "img/stayform/screens/dining.jpg",
+       "spots": [
+        {
+         "x": 2,
+         "y": 7,
+         "w": 20,
+         "h": 8,
+         "to": "home"
+        },
+        {
+         "x": 5,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "home"
+        },
+        {
+         "x": 23,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "concierge"
+        },
+        {
+         "x": 41,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "key"
+        },
+        {
+         "x": 59,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "offers"
+        },
+        {
+         "x": 77,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "stay"
+        }
+       ]
+      },
+      {
+       "id": "offers",
+       "title": "Exclusive offers",
+       "note": "Member pricing",
+       "group": "Book",
+       "src": "img/stayform/screens/offers.jpg",
+       "spots": [
+        {
+         "x": 2,
+         "y": 7,
+         "w": 20,
+         "h": 8,
+         "to": "home"
+        },
+        {
+         "x": 5,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "home"
+        },
+        {
+         "x": 23,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "concierge"
+        },
+        {
+         "x": 41,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "key"
+        },
+        {
+         "x": 59,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "offers"
+        },
+        {
+         "x": 77,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "stay"
+        }
+       ]
+      },
+      {
+       "id": "explore",
+       "title": "Explore nearby",
+       "note": "Branded map and pins",
+       "group": "Explore",
+       "src": "img/stayform/screens/explore.jpg",
+       "spots": [
+        {
+         "x": 5,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "home"
+        },
+        {
+         "x": 23,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "concierge"
+        },
+        {
+         "x": 41,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "key"
+        },
+        {
+         "x": 59,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "offers"
+        },
+        {
+         "x": 77,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "stay"
+        }
+       ]
+      },
+      {
+       "id": "today",
+       "title": "Today",
+       "note": "Weather and live itinerary",
+       "group": "Explore",
+       "src": "img/stayform/screens/today.jpg",
+       "spots": [
+        {
+         "x": 2,
+         "y": 7,
+         "w": 20,
+         "h": 8,
+         "to": "home"
+        },
+        {
+         "x": 5,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "home"
+        },
+        {
+         "x": 23,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "concierge"
+        },
+        {
+         "x": 41,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "key"
+        },
+        {
+         "x": 59,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "offers"
+        },
+        {
+         "x": 77,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "stay"
+        }
+       ]
+      },
+      {
+       "id": "beaches",
+       "title": "Beaches",
+       "note": "Property and public shores",
+       "group": "Explore",
+       "src": "img/stayform/screens/beaches.jpg",
+       "spots": [
+        {
+         "x": 2,
+         "y": 7,
+         "w": 20,
+         "h": 8,
+         "to": "home"
+        },
+        {
+         "x": 5,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "home"
+        },
+        {
+         "x": 23,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "concierge"
+        },
+        {
+         "x": 41,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "key"
+        },
+        {
+         "x": 59,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "offers"
+        },
+        {
+         "x": 77,
+         "y": 91,
+         "w": 18,
+         "h": 8,
+         "to": "stay"
+        }
+       ]
+      },
+      {
+       "id": "wellness",
+       "title": "Wellness",
+       "note": "Treatments and booking",
+       "group": "Explore",
+       "src": "img/stayform/screens/wellness.jpg",
+       "spots": [
+        {
+         "x": 2,
+         "y": 7,
+         "w": 20,
+         "h": 8,
+         "to": "home"
+        },
+        {
+         "x": 8,
+         "y": 87,
+         "w": 84,
+         "h": 8,
+         "act": "book"
+        }
+       ]
+      },
+      {
+       "id": "concierge",
+       "title": "Concierge",
+       "note": "Chat that turns requests into bookings",
+       "group": "Explore",
+       "src": "img/stayform/screens/concierge.jpg",
+       "spots": [
+        {
+         "x": 2,
+         "y": 7,
+         "w": 20,
+         "h": 8,
+         "to": "home"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "img/stayform/proposition.jpg",
+     "alt": "Stayform home screen icon on a phone"
+    },
+    {
+     "type": "split",
+     "label": "Home",
+     "title": "How can we help?",
+     "text": "The home screen opens on the guest's stay, then six clear doors: stay, offers, dine, wellness, beaches and explore. Live weather and wellness bookings sit one tap away.",
+     "src": "img/stayform/home.jpg",
+     "alt": "Stayform home and wellness screens"
+    },
+    {
+     "type": "planner",
+     "label": "Planning",
+     "title": "Your day, already arranged",
+     "text": "Nearby places are sorted by distance, and every booking lands on a single itinerary timeline the guest can glance at between the pool and dinner. Tap a moment on the timeline to move the live marker.",
+     "nearby": [
+      {
+       "name": "Aurelia Private Beach",
+       "meta": "Sun loungers · Towel service",
+       "dist": "0.1 km",
+       "rating": "4.9",
+       "img": "img/stayform/beach-private.jpg"
+      },
+      {
+       "name": "Coral Bay",
+       "meta": "Snorkelling · Shallow reef",
+       "dist": "1.2 km",
+       "rating": "4.7",
+       "img": "img/stayform/beach-coral.jpg"
+      },
+      {
+       "name": "Sunset Beach",
+       "meta": "Golden hour · Beach bar",
+       "dist": "2.0 km",
+       "rating": "4.6",
+       "img": "img/stayform/beach-sunset.jpg"
+      }
+     ],
+     "itinerary": [
+      {
+       "time": "11:00",
+       "title": "Yoga by the Beach",
+       "place": "Wellness Pavilion",
+       "icon": "spa"
+      },
+      {
+       "time": "12:30",
+       "title": "Cooking Class with Chef Marco",
+       "place": "Culinary Studio",
+       "icon": "tag"
+      },
+      {
+       "time": "16:00",
+       "title": "Guided Nature Walk",
+       "place": "Forest Trail",
+       "icon": "sun"
+      },
+      {
+       "time": "18:30",
+       "title": "Dinner at Azure",
+       "place": "Table for two · Terrace",
+       "icon": "dine"
+      },
+      {
+       "time": "20:00",
+       "title": "Sunset Cocktail",
+       "place": "Aurelia Lounge",
+       "icon": "sunset"
+      }
+     ]
+    },
+    {
+     "type": "typography",
+     "label": "Typography",
+     "primary": {
+      "name": "Jost",
+      "text": "A modern geometric sans serif that brings clarity, confidence and ease to every guest interaction.",
+      "weights": [
+       [
+        "Light",
+        300
+       ],
+       [
+        "Regular",
+        400
+       ],
+       [
+        "Medium",
+        500
+       ],
+       [
+        "SemiBold",
+        600
+       ]
+      ]
+     },
+     "usage": "Clarity, from check in to check out.",
+     "secondary": {
+      "name": "Cormorant Garamond",
+      "role": "Secondary typeface, editorial and place",
+      "text": "An elegant serif for expressive hotel moments, editorial headlines and a refined sense of place.",
+      "sample": "Stay beautifully."
+     }
+    },
+    {
+     "type": "icons",
+     "label": "Iconography",
+     "title": "Thirty icons, one calm line",
+     "text": "Thirty icons on a 24px grid with a 1.6px stroke and round caps: warm enough to sit beside a serif, precise enough to read at tab bar size.",
+     "src": "data/stayform-icons.json",
+     "order": [
+      "home",
+      "key",
+      "inbox",
+      "user",
+      "spa",
+      "bell",
+      "droplet",
+      "bed",
+      "pin",
+      "dine",
+      "star",
+      "beach",
+      "filter",
+      "compass",
+      "search",
+      "clock",
+      "wind",
+      "wifi",
+      "hotel",
+      "sunset",
+      "sun",
+      "send",
+      "crown",
+      "lock",
+      "concierge",
+      "car",
+      "tag",
+      "calendar",
+      "share",
+      "chevron"
+     ],
+     "accent": [
+      "home",
+      "key",
+      "inbox",
+      "crown"
+     ],
+     "fill": [
+      "compass"
+     ]
+    },
+    {
+     "type": "themes",
+     "label": "Theming",
+     "title": "One product, every brand",
+     "text": "Stayform ships as a themable shell. A property supplies a logo, two brand colors and a type pairing. Every screen, chip, tab bar and empty state reskins from those tokens, with no bespoke build per hotel. Try the four reference skins.",
+     "items": [
+      {
+       "name": "Coastal Navy",
+       "desc": "Resort and beachfront properties",
+       "base": "#17375a",
+       "accent": "#c3d64a",
+       "src": "img/stayform/theme-navy.jpg"
+      },
+      {
+       "name": "Desert Sand",
+       "desc": "Warm earth palette for desert and heritage hotels",
+       "base": "#6b4a2d",
+       "accent": "#e0a63c",
+       "src": "img/stayform/theme-sand.jpg"
+      },
+      {
+       "name": "Emerald Reserve",
+       "desc": "Deep green and gold for lodges and reserves",
+       "base": "#0f3d31",
+       "accent": "#e8d27a",
+       "src": "img/stayform/theme-emerald.jpg"
+      },
+      {
+       "name": "Graphite Luxe",
+       "desc": "Neutral graphite for urban design hotels",
+       "base": "#25272c",
+       "accent": "#c8b996",
+       "src": "img/stayform/theme-graphite.jpg"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "img/stayform/moments.jpg",
+     "alt": "Room detail, summer offer and digital key in use"
+    },
+    {
+     "type": "image",
+     "src": "img/stayform/concierge.jpg",
+     "alt": "Concierge chat on a phone"
+    },
+    {
+     "type": "image",
+     "src": "img/stayform/discovery.jpg",
+     "alt": "Map based discovery screen"
+    },
+    {
+     "type": "image",
+     "src": "img/stayform/lobby.jpg",
+     "alt": "Aurelia table sign with a QR code in a resort lobby"
+    }
+   ]
+  },
+  {
+   "id": "maciej-krol",
+   "title": "Maciej Król",
+   "subtitle": "Artist website",
+   "featured": true,
+   "cover": "img/maciej/card.jpg",
+   "hover": "img/maciej/14-outro.jpg",
+   "summary": "A portfolio website for a painter, parametric designer and architect, where oil on canvas and computational structure share one bold, brutalist grid.",
+   "tags": [
+    "UI/UX",
+    "Web design",
+    "Design system",
+    "2026"
+   ],
+   "intro": "Oil on canvas and computational structure, sharing one bold grid.",
+   "meta": [
+    {
+     "label": "Role",
+     "value": "UI/UX, web design"
+    },
+    {
+     "label": "Type",
+     "value": "Anton, Space Grotesk"
+    },
+    {
+     "label": "Tools",
+     "value": "Figma"
+    },
+    {
+     "label": "Year",
+     "value": "2026"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "gallery",
+     "seamless": true,
+     "items": [
+      {
+       "video": "img/maciej/01-cover.mp4",
+       "poster": "img/maciej/01-cover-poster.jpg",
+       "alt": "Maciej Król cover"
+      },
+      {
+       "src": "img/maciej/02-overview.jpg",
+       "alt": "Maciej Król overview"
+      },
+      {
+       "video": "img/maciej/03-hero.mp4",
+       "poster": "img/maciej/03-hero-poster.jpg",
+       "alt": "Maciej Król hero"
+      },
+      {
+       "video": "img/maciej/04-grid.mp4",
+       "poster": "img/maciej/04-grid-poster.jpg",
+       "alt": "Maciej Król grid"
+      },
+      {
+       "src": "img/maciej/05-typography.jpg",
+       "alt": "Maciej Król typography"
+      },
+      {
+       "video": "img/maciej/06-homepage.mp4",
+       "poster": "img/maciej/06-homepage-poster.jpg",
+       "alt": "Maciej Król homepage"
+      },
+      {
+       "video": "img/maciej/07-art.mp4",
+       "poster": "img/maciej/07-art-poster.jpg",
+       "alt": "Maciej Król art"
+      },
+      {
+       "video": "img/maciej/08-design.mp4",
+       "poster": "img/maciej/08-design-poster.jpg",
+       "alt": "Maciej Król design"
+      },
+      {
+       "video": "img/maciej/09-design-item.mp4",
+       "poster": "img/maciej/09-design-item-poster.jpg",
+       "alt": "Maciej Król design item"
+      },
+      {
+       "video": "img/maciej/10-sitemap.mp4",
+       "poster": "img/maciej/10-sitemap-poster.jpg",
+       "alt": "Maciej Król sitemap"
+      },
+      {
+       "video": "img/maciej/11-news.mp4",
+       "poster": "img/maciej/11-news-poster.jpg",
+       "alt": "Maciej Król news"
+      },
+      {
+       "video": "img/maciej/12-mobile.mp4",
+       "poster": "img/maciej/12-mobile-poster.jpg",
+       "alt": "Maciej Król mobile"
+      },
+      {
+       "video": "img/maciej/13-mobile-templates.mp4",
+       "poster": "img/maciej/13-mobile-templates-poster.jpg",
+       "alt": "Maciej Król mobile templates"
+      },
+      {
+       "src": "img/maciej/14-outro.jpg",
+       "alt": "Maciej Król outro"
+      }
+     ]
+    }
+   ],
+   "bare": true
+  },
+  {
+   "id": "luna",
+   "title": "Luna",
+   "subtitle": "Digital health app",
+   "cover": "img/luna/cover.jpg",
+   "summary": "A gentle companion that keeps people in cancer treatment connected to their physiotherapist, one manageable check-in at a time.",
+   "intro": "Luna is a gentle mobile companion that keeps people in cancer treatment connected to their physiotherapist, one manageable check-in at a time.",
+   "meta": [
+    {
+     "label": "Role",
+     "value": "Research · UX / UI · Illustration"
+    },
+    {
+     "label": "Focus",
+     "value": "Digital health · Oncology"
+    },
+    {
+     "label": "Type",
+     "value": "Product design"
+    },
+    {
+     "label": "Platform",
+     "value": "Patient app + physiotherapist companion"
+    }
+   ],
+   "link": "https://lipdzn.com/luna-app",
+   "blocks": [
+    {
+     "type": "luHero",
+     "word": "img/luna/wordmark.svg",
+     "phone": "img/luna/phone-hero.webp",
+     "alt": "Luna home screen: Hi Emma, you've got this! One day at a time"
+    },
+    {
+     "type": "statement",
+     "label": "Overview",
+     "lead": "A project about designing for",
+     "accent": "low-energy days, not ideal ones.",
+     "text": "Luna is a gentle mobile companion that keeps people in cancer treatment connected to their physiotherapist, one manageable check-in at a time."
+    },
+    {
+     "type": "statement",
+     "label": "The challenge",
+     "lead": "Staying active can help.",
+     "accent": "Doing it during treatment is another story.",
+     "text": "Physical activity can play an important role during and after cancer treatment. But fatigue, side effects and changing energy levels can make even familiar routines feel unpredictable. The challenge was not simply to help people exercise more. It was to help them understand what feels possible today and feel supported in making that decision."
+    },
+    {
+     "type": "luScope",
+     "label": "Scope of work",
+     "text": "From understanding patients and physiotherapists to a validated, accessible interface. Every phase built confidence into Luna's recovery experience.",
+     "phases": [
+      {
+       "name": "Research",
+       "color": "#ffffff",
+       "items": [
+        "Patient interviews",
+        "Physio interviews",
+        "Competitor analysis",
+        "Design research"
+       ]
+      },
+      {
+       "name": "Strategy",
+       "color": "#fdf1dc",
+       "items": [
+        "Problem framing",
+        "Personas",
+        "Journey mapping",
+        "Concept exploration"
+       ]
+      },
+      {
+       "name": "Ideation",
+       "color": "#fbd9c6",
+       "items": [
+        "Early concepts",
+        "User flows",
+        "Wireframes"
+       ]
+      },
+      {
+       "name": "Design",
+       "color": "#f6b79f",
+       "items": [
+        "Visual direction",
+        "Design system",
+        "Core screens"
+       ]
+      },
+      {
+       "name": "Testing",
+       "color": "#eef3d6",
+       "items": [
+        "Prototype testing",
+        "Iteration",
+        "Accessibility checks"
+       ]
+      },
+      {
+       "name": "Handoff",
+       "color": "#e8f3f7",
+       "items": [
+        "Final prototype",
+        "Case study assets",
+        "Annotations"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "luInsight",
+     "label": "Research insights",
+     "note": "What patients and physiotherapists told us.",
+     "photo": "img/luna/research.jpg",
+     "alt": "A woman resting by the window with a cup of tea, eyes closed",
+     "quote": "“I don’t need to be pushed. I need to be understood.”",
+     "cite": "Patient interview",
+     "chips": [
+      {
+       "text": "Energy is unpredictable",
+       "x": 6,
+       "y": 12,
+       "bg": "#e5eed9"
+      },
+      {
+       "text": "Connection builds confidence",
+       "x": 50,
+       "y": 4,
+       "bg": "#faf3f1"
+      },
+      {
+       "text": "Small wins matter most",
+       "x": 1,
+       "y": 62,
+       "bg": "#e6eaf3"
+      },
+      {
+       "text": "Context > numbers",
+       "x": 54,
+       "y": 80,
+       "bg": "#e5eed9"
+      }
+     ],
+     "principles": [
+      {
+       "icon": "heart",
+       "text": "Empathy over intensity",
+       "bg": "#e5eed9",
+       "fg": "#5e8a4a"
+      },
+      {
+       "icon": "check",
+       "text": "Flexibility over rigidity",
+       "bg": "#fbe3d8",
+       "fg": "#ed8b6b"
+      },
+      {
+       "icon": "people",
+       "text": "Partnership over instruction",
+       "bg": "#e6eaf3",
+       "fg": "#5e78b0"
+      }
+     ]
+    },
+    {
+     "type": "luAudience",
+     "label": "The audience",
+     "note": "Designed around two sides of care",
+     "cards": [
+      {
+       "title": "The patient",
+       "items": [
+        "Understand my body.",
+        "See my progress.",
+        "Know what feels possible today."
+       ],
+       "img": "img/luna/patient.webp",
+       "alt": "A patient wearing a headscarf smiling at her phone"
+      },
+      {
+       "title": "The physiotherapist",
+       "items": [
+        "See what happens between sessions.",
+        "Recognise patterns.",
+        "Have better conversations."
+       ],
+       "img": "img/luna/physio.webp",
+       "alt": "A physiotherapist reviewing a tablet"
+      }
+     ],
+     "links": [
+      {
+       "icon": "heart",
+       "title": "Build trust",
+       "text": "Feel understood and supported",
+       "bg": "#e5eed9",
+       "fg": "#5e8a4a"
+      },
+      {
+       "icon": "people",
+       "title": "Work together",
+       "text": "Share updates and set realistic goals",
+       "bg": "#fbe3d8",
+       "fg": "#ed8b6b"
+      },
+      {
+       "icon": "tick",
+       "title": "Track what matters",
+       "text": "Focus on energy, not just symptoms",
+       "bg": "#e6eaf3",
+       "fg": "#263a6c"
+      }
+     ]
+    },
+    {
+     "type": "luSloth",
+     "label": "The character",
+     "title": "Why a sloth",
+     "text": [
+      "Cancer treatment can change the pace of everyday life. Fatigue, discomfort and fluctuating energy may mean moving more slowly, resting more often or simply taking things one day at a time.",
+      "We chose a sloth because she makes that slower pace feel valid rather than negative.",
+      "Calm, patient and unhurried, Luna is a reminder that progress does not have to be fast to matter. She never pushes the user to keep up. She meets them exactly where they are."
+     ],
+     "sloths": [
+      {
+       "src": "img/luna/sloth1.svg",
+       "alt": "Luna waving hello"
+      },
+      {
+       "src": "img/luna/sloth2.svg",
+       "alt": "Luna celebrating with confetti"
+      },
+      {
+       "src": "img/luna/sloth3.svg",
+       "alt": "Luna meditating"
+      },
+      {
+       "src": "img/luna/sloth4.svg",
+       "alt": "Luna sleepy"
+      },
+      {
+       "src": "img/luna/sloth5.svg",
+       "alt": "Luna thinking"
+      },
+      {
+       "src": "img/luna/sloth6.svg",
+       "alt": "Luna saying cheers"
+      }
+     ],
+     "after": {
+      "title": "Going slowly is",
+      "accent": "still moving forward.",
+      "text": "Some days progress looks like movement. Other days it looks like rest. The sloth became a symbol of gentle progress, pacing and self-compassion, qualities that felt far more appropriate for Luna than a high-energy fitness mascot."
+     }
+    },
+    {
+     "type": "luPrinciples",
+     "label": "Experience principles",
+     "title": "Five qualities, one feeling",
+     "text": "The product should feel calm before it feels clever. These principles kept the interface human across both patient and physiotherapist views.",
+     "axes": [
+      {
+       "name": "CALM",
+       "v": 0.74
+      },
+      {
+       "name": "CLEAR",
+       "v": 0.84
+      },
+      {
+       "name": "ENCOURAGING",
+       "v": 0.86
+      },
+      {
+       "name": "HUMAN",
+       "v": 0.78
+      },
+      {
+       "name": "WARM",
+       "v": 0.82
+      }
+     ],
+     "pillars": [
+      {
+       "title": "Listen",
+       "text": "We tune in to how you feel, every day.",
+       "bg": "#e5eed9"
+      },
+      {
+       "title": "Adapt",
+       "text": "We adjust with you, because every day is different.",
+       "bg": "#fbe3d8"
+      },
+      {
+       "title": "Encourage",
+       "text": "We celebrate small wins and remind you of your strength.",
+       "bg": "#fdf1dc"
+      },
+      {
+       "title": "Connect",
+       "text": "We bridge you and your care team, seamlessly.",
+       "bg": "#e6eaf3"
+      }
+     ]
+    },
+    {
+     "type": "luMood",
+     "label": "UI design",
+     "title": "Built for the hardest days",
+     "text": "Mood, body and activity logging avoid heavy forms. The interaction is tappable, visual and forgiving.",
+     "phone": "img/luna/phone-mood.webp",
+     "alt": "Mood check-in screen: How are you feeling today?",
+     "words": [
+      "Adventurous",
+      "Passionate",
+      "Motivated",
+      "Resilient",
+      "Empathetic",
+      "Analytical",
+      "Collaborative",
+      "Relaxed",
+      "Curious",
+      "Empowered",
+      "Mindful",
+      "Serene",
+      "Resourceful",
+      "Visionary",
+      "Innovative",
+      "Dynamic",
+      "Detail-oriented",
+      "Diligent",
+      "Courageous",
+      "Hopeful",
+      "Focused",
+      "Inspired",
+      "Joyful",
+      "Creative",
+      "Determined",
+      "Calm",
+      "Grateful"
+     ]
+    }
+   ],
+   "nocover": true,
+   "hero": "img/luna/header.jpg"
+  },
+  {
+   "id": "popcorn-girl",
+   "title": "Popcorn Girl",
+   "subtitle": "Brand and web",
+   "cover": "img/popcorn/card.jpg",
+   "summary": "Brand and website redesign for a Las Vegas popcorn shop.",
+   "intro": "Brand and website redesign for a Las Vegas popcorn shop.",
+   "meta": [
+    {
+     "label": "Scope",
+     "value": "Brand and website redesign"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "gallery",
+     "seamless": true,
+     "items": [
+      {
+       "src": "img/popcorn/00-hero.jpg",
+       "alt": "Popcorn Girl hero"
+      },
+      {
+       "src": "img/popcorn/02-intro.jpg",
+       "alt": "Popcorn Girl intro"
+      },
+      {
+       "src": "img/popcorn/03-then-now.jpg",
+       "alt": "Popcorn Girl then now"
+      },
+      {
+       "src": "img/popcorn/04-identity.jpg",
+       "alt": "Popcorn Girl identity"
+      },
+      {
+       "src": "img/popcorn/04d-packaging.jpg",
+       "alt": "Popcorn Girl packaging"
+      },
+      {
+       "src": "img/popcorn/04e-shop.jpg",
+       "alt": "Popcorn Girl shop"
+      },
+      {
+       "src": "img/popcorn/05-colour-type.jpg",
+       "alt": "Popcorn Girl colour type"
+      },
+      {
+       "src": "img/popcorn/06-photography.jpg",
+       "alt": "Popcorn Girl photography"
+      },
+      {
+       "video": "img/popcorn/07-homepage.mp4",
+       "poster": "img/popcorn/07-homepage-poster.jpg",
+       "alt": "Popcorn Girl homepage"
+      },
+      {
+       "video": "img/popcorn/08-flavours.mp4",
+       "poster": "img/popcorn/08-flavours-poster.jpg",
+       "alt": "Popcorn Girl flavours"
+      },
+      {
+       "video": "img/popcorn/09-flavourwall.mp4",
+       "poster": "img/popcorn/09-flavourwall-poster.jpg",
+       "alt": "Popcorn Girl flavourwall"
+      },
+      {
+       "video": "img/popcorn/10-mobile.mp4",
+       "poster": "img/popcorn/10-mobile-poster.jpg",
+       "alt": "Popcorn Girl mobile"
+      },
+      {
+       "video": "img/popcorn/11-come-say-hi.mp4",
+       "poster": "img/popcorn/11-come-say-hi-poster.jpg",
+       "alt": "Popcorn Girl come say hi"
+      },
+      {
+       "src": "img/popcorn/12-design-system.jpg",
+       "alt": "Popcorn Girl design system"
+      },
+      {
+       "src": "img/popcorn/13-statement.jpg",
+       "alt": "Popcorn Girl statement"
+      },
+      {
+       "src": "img/popcorn/14-thank-you.jpg",
+       "alt": "Popcorn Girl thank you"
+      }
+     ]
+    }
+   ],
+   "bare": true
+  },
+  {
+   "id": "marisias-granola",
+   "title": "Marisia's Granola",
+   "subtitle": "Brand and web",
+   "cover": "img/granola/card.jpg",
+   "summary": "A responsive online shop for a small batch granola brand.",
+   "intro": "A responsive online shop for a small batch granola brand.",
+   "meta": [
+    {
+     "label": "Scope",
+     "value": "Brand and web design"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "img/granola/01-cover.jpg",
+       "alt": "Marisia's Granola cover"
+      },
+      {
+       "src": "img/granola/02-process.jpg",
+       "alt": "Marisia's Granola process"
+      },
+      {
+       "video": "img/granola/home-animation.mp4",
+       "poster": "img/granola/home-animation-poster.jpg",
+       "alt": "Homepage scroll animation"
+      },
+      {
+       "src": "img/granola/03-home.jpg",
+       "alt": "Marisia's Granola home"
+      },
+      {
+       "src": "img/granola/04-mobile.jpg",
+       "alt": "Marisia's Granola mobile"
+      },
+      {
+       "src": "img/granola/05-philosophy.jpg",
+       "alt": "Marisia's Granola philosophy"
+      },
+      {
+       "src": "img/granola/06-campaign.jpg",
+       "alt": "Marisia's Granola campaign"
+      },
+      {
+       "src": "img/granola/07-lifestyle.jpg",
+       "alt": "Marisia's Granola lifestyle"
+      },
+      {
+       "src": "img/granola/08-ritual.jpg",
+       "alt": "Marisia's Granola ritual"
+      },
+      {
+       "src": "img/granola/09-flavours.jpg",
+       "alt": "Marisia's Granola flavours"
+      },
+      {
+       "src": "img/granola/10-breakfast.jpg",
+       "alt": "Marisia's Granola breakfast"
+      },
+      {
+       "src": "img/granola/11-giftboxes.jpg",
+       "alt": "Marisia's Granola giftboxes"
+      },
+      {
+       "src": "img/granola/12-social.jpg",
+       "alt": "Marisia's Granola social",
+       "space": true
+      },
+      {
+       "src": "img/granola/13-unboxing.jpg",
+       "alt": "Marisia's Granola unboxing"
+      },
+      {
+       "src": "img/granola/14-thanks.jpg",
+       "alt": "Marisia's Granola thanks"
+      }
+     ],
+     "seamless": true
+    }
+   ],
+   "bare": true
+  }
+ ]
+}

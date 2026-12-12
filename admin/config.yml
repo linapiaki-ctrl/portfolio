@@ -1,0 +1,59 @@
+# Sveltia CMS for Lina Piaki's portfolio
+# Open yoursite/admin, choose "Sign In with Token" and paste your GitHub token.
+backend:
+  name: github
+  repo: linapiaki-ctrl/portfolio
+  branch: main
+  # Saving does not put the site online. Press "Publish Changes" when you are ready.
+  skip_ci: true
+
+media_folder: img/uploads
+public_folder: img/uploads
+
+collections:
+  - name: site
+    label: Portfolio
+    files:
+      - name: projects
+        label: Projects
+        file: data/content.json
+        format: json
+        fields:
+          - name: projects
+            label: Projects
+            label_singular: Project
+            hint: Drag projects to change their order on the homepage.
+            widget: list
+            summary: "{{title}}"
+            allow_add: false
+            allow_remove: false
+            fields:
+              - { name: id, label: "Project ID (do not change)", widget: string }
+              - { name: title, label: Title, widget: string }
+              - { name: subtitle, label: Subtitle, widget: string, required: false }
+              - { name: featured, label: "Featured on homepage", widget: boolean, default: false }
+              - { name: cover, label: "Preview image", widget: image }
+              - { name: hover, label: "Hover image", widget: image, required: false }
+              - { name: summary, label: "Short description", widget: text }
+              - { name: intro, label: "Intro on the case study page", widget: text, required: false }
+              - name: meta
+                label: "Project facts"
+                widget: list
+                required: false
+                summary: "{{label}}: {{value}}"
+                fields:
+                  - { name: label, label: Label, widget: string }
+                  - { name: value, label: Value, widget: string }
+              - { name: link, label: "External link", widget: string, required: false }
+              - name: gallery
+                label: "Gallery (images and videos, top to bottom)"
+                hint: "Only used on pages that are a gallery: Maciej Król, Popcorn Girl and Marisia's Granola."
+                widget: list
+                required: false
+                summary: "{{src}}{{video}} {{alt}}"
+                fields:
+                  - { name: src, label: Image, widget: image, required: false }
+                  - { name: video, label: "Video (mp4)", widget: file, required: false }
+                  - { name: poster, label: "Video poster image", widget: image, required: false }
+                  - { name: alt, label: "Description", widget: string, required: false }
+                  - { name: space, label: "Add space around it", widget: boolean, default: false }

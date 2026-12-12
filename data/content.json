@@ -1,0 +1,325 @@
+{
+  "projects": [
+    {
+      "id": "stayform",
+      "title": "Stayform",
+      "subtitle": "Hotel guest app",
+      "featured": true,
+      "cover": "img/stayform/cover.jpg",
+      "summary": "A white label guest companion for luxury properties. Designed for seamless stays, exclusive offers and unforgettable experiences, reskinned per brand in minutes.",
+      "intro": "A white label guest app that every hotel can make its own.",
+      "meta": [
+        {
+          "label": "Role",
+          "value": "Product and UI design"
+        },
+        {
+          "label": "Scope",
+          "value": "Design system, full UX flow"
+        },
+        {
+          "label": "Timeline",
+          "value": "16 weeks"
+        },
+        {
+          "label": "Platform",
+          "value": "iOS and Android"
+        },
+        {
+          "label": "Year",
+          "value": "2026"
+        }
+      ]
+    },
+    {
+      "id": "maciej-krol",
+      "title": "Maciej Król",
+      "subtitle": "Artist website",
+      "featured": true,
+      "cover": "img/maciej/card.jpg",
+      "hover": "img/maciej/14-outro.jpg",
+      "summary": "A portfolio website for a painter, parametric designer and architect, where oil on canvas and computational structure share one bold, brutalist grid.",
+      "intro": "Oil on canvas and computational structure, sharing one bold grid.",
+      "meta": [
+        {
+          "label": "Role",
+          "value": "UI/UX, web design"
+        },
+        {
+          "label": "Type",
+          "value": "Anton, Space Grotesk"
+        },
+        {
+          "label": "Tools",
+          "value": "Figma"
+        },
+        {
+          "label": "Year",
+          "value": "2026"
+        }
+      ],
+      "gallery": [
+        {
+          "video": "img/maciej/01-cover.mp4",
+          "poster": "img/maciej/01-cover-poster.jpg",
+          "alt": "Maciej Król cover"
+        },
+        {
+          "src": "img/maciej/02-overview.jpg",
+          "alt": "Maciej Król overview"
+        },
+        {
+          "video": "img/maciej/03-hero.mp4",
+          "poster": "img/maciej/03-hero-poster.jpg",
+          "alt": "Maciej Król hero"
+        },
+        {
+          "video": "img/maciej/04-grid.mp4",
+          "poster": "img/maciej/04-grid-poster.jpg",
+          "alt": "Maciej Król grid"
+        },
+        {
+          "src": "img/maciej/05-typography.jpg",
+          "alt": "Maciej Król typography"
+        },
+        {
+          "video": "img/maciej/06-homepage.mp4",
+          "poster": "img/maciej/06-homepage-poster.jpg",
+          "alt": "Maciej Król homepage"
+        },
+        {
+          "video": "img/maciej/07-art.mp4",
+          "poster": "img/maciej/07-art-poster.jpg",
+          "alt": "Maciej Król art"
+        },
+        {
+          "video": "img/maciej/08-design.mp4",
+          "poster": "img/maciej/08-design-poster.jpg",
+          "alt": "Maciej Król design"
+        },
+        {
+          "video": "img/maciej/09-design-item.mp4",
+          "poster": "img/maciej/09-design-item-poster.jpg",
+          "alt": "Maciej Król design item"
+        },
+        {
+          "video": "img/maciej/10-sitemap.mp4",
+          "poster": "img/maciej/10-sitemap-poster.jpg",
+          "alt": "Maciej Król sitemap"
+        },
+        {
+          "video": "img/maciej/11-news.mp4",
+          "poster": "img/maciej/11-news-poster.jpg",
+          "alt": "Maciej Król news"
+        },
+        {
+          "video": "img/maciej/12-mobile.mp4",
+          "poster": "img/maciej/12-mobile-poster.jpg",
+          "alt": "Maciej Król mobile"
+        },
+        {
+          "video": "img/maciej/13-mobile-templates.mp4",
+          "poster": "img/maciej/13-mobile-templates-poster.jpg",
+          "alt": "Maciej Król mobile templates"
+        },
+        {
+          "src": "img/maciej/14-outro.jpg",
+          "alt": "Maciej Król outro"
+        }
+      ]
+    },
+    {
+      "id": "luna",
+      "title": "Luna",
+      "subtitle": "Digital health app",
+      "featured": false,
+      "cover": "img/luna/cover.jpg",
+      "summary": "A gentle companion that keeps people in cancer treatment connected to their physiotherapist, one manageable check-in at a time.",
+      "intro": "Luna is a gentle mobile companion that keeps people in cancer treatment connected to their physiotherapist, one manageable check-in at a time.",
+      "meta": [
+        {
+          "label": "Role",
+          "value": "Research · UX / UI · Illustration"
+        },
+        {
+          "label": "Focus",
+          "value": "Digital health · Oncology"
+        },
+        {
+          "label": "Type",
+          "value": "Product design"
+        },
+        {
+          "label": "Platform",
+          "value": "Patient app + physiotherapist companion"
+        }
+      ],
+      "link": "https://lipdzn.com/luna-app"
+    },
+    {
+      "id": "popcorn-girl",
+      "title": "Popcorn Girl",
+      "subtitle": "Brand and web",
+      "featured": false,
+      "cover": "img/popcorn/card.jpg",
+      "summary": "Brand and website redesign for a Las Vegas popcorn shop.",
+      "intro": "Brand and website redesign for a Las Vegas popcorn shop.",
+      "meta": [
+        {
+          "label": "Scope",
+          "value": "Brand and website redesign"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "img/popcorn/00-hero.jpg",
+          "alt": "Popcorn Girl hero"
+        },
+        {
+          "src": "img/popcorn/02-intro.jpg",
+          "alt": "Popcorn Girl intro"
+        },
+        {
+          "src": "img/popcorn/03-then-now.jpg",
+          "alt": "Popcorn Girl then now"
+        },
+        {
+          "src": "img/popcorn/04-identity.jpg",
+          "alt": "Popcorn Girl identity"
+        },
+        {
+          "src": "img/popcorn/04d-packaging.jpg",
+          "alt": "Popcorn Girl packaging"
+        },
+        {
+          "src": "img/popcorn/04e-shop.jpg",
+          "alt": "Popcorn Girl shop"
+        },
+        {
+          "src": "img/popcorn/05-colour-type.jpg",
+          "alt": "Popcorn Girl colour type"
+        },
+        {
+          "src": "img/popcorn/06-photography.jpg",
+          "alt": "Popcorn Girl photography"
+        },
+        {
+          "video": "img/popcorn/07-homepage.mp4",
+          "poster": "img/popcorn/07-homepage-poster.jpg",
+          "alt": "Popcorn Girl homepage"
+        },
+        {
+          "video": "img/popcorn/08-flavours.mp4",
+          "poster": "img/popcorn/08-flavours-poster.jpg",
+          "alt": "Popcorn Girl flavours"
+        },
+        {
+          "video": "img/popcorn/09-flavourwall.mp4",
+          "poster": "img/popcorn/09-flavourwall-poster.jpg",
+          "alt": "Popcorn Girl flavourwall"
+        },
+        {
+          "video": "img/popcorn/10-mobile.mp4",
+          "poster": "img/popcorn/10-mobile-poster.jpg",
+          "alt": "Popcorn Girl mobile"
+        },
+        {
+          "video": "img/popcorn/11-come-say-hi.mp4",
+          "poster": "img/popcorn/11-come-say-hi-poster.jpg",
+          "alt": "Popcorn Girl come say hi"
+        },
+        {
+          "src": "img/popcorn/12-design-system.jpg",
+          "alt": "Popcorn Girl design system"
+        },
+        {
+          "src": "img/popcorn/13-statement.jpg",
+          "alt": "Popcorn Girl statement"
+        },
+        {
+          "src": "img/popcorn/14-thank-you.jpg",
+          "alt": "Popcorn Girl thank you"
+        }
+      ]
+    },
+    {
+      "id": "marisias-granola",
+      "title": "Marisia's Granola",
+      "subtitle": "Brand and web",
+      "featured": false,
+      "cover": "img/granola/card.jpg",
+      "summary": "A responsive online shop for a small batch granola brand.",
+      "intro": "A responsive online shop for a small batch granola brand.",
+      "meta": [
+        {
+          "label": "Scope",
+          "value": "Brand and web design"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "img/granola/01-cover.jpg",
+          "alt": "Marisia's Granola cover"
+        },
+        {
+          "src": "img/granola/02-process.jpg",
+          "alt": "Marisia's Granola process"
+        },
+        {
+          "video": "img/granola/home-animation.mp4",
+          "poster": "img/granola/home-animation-poster.jpg",
+          "alt": "Homepage scroll animation"
+        },
+        {
+          "src": "img/granola/03-home.jpg",
+          "alt": "Marisia's Granola home"
+        },
+        {
+          "src": "img/granola/04-mobile.jpg",
+          "alt": "Marisia's Granola mobile"
+        },
+        {
+          "src": "img/granola/05-philosophy.jpg",
+          "alt": "Marisia's Granola philosophy"
+        },
+        {
+          "src": "img/granola/06-campaign.jpg",
+          "alt": "Marisia's Granola campaign"
+        },
+        {
+          "src": "img/granola/07-lifestyle.jpg",
+          "alt": "Marisia's Granola lifestyle"
+        },
+        {
+          "src": "img/granola/08-ritual.jpg",
+          "alt": "Marisia's Granola ritual"
+        },
+        {
+          "src": "img/granola/09-flavours.jpg",
+          "alt": "Marisia's Granola flavours"
+        },
+        {
+          "src": "img/granola/10-breakfast.jpg",
+          "alt": "Marisia's Granola breakfast"
+        },
+        {
+          "src": "img/granola/11-giftboxes.jpg",
+          "alt": "Marisia's Granola giftboxes"
+        },
+        {
+          "src": "img/granola/12-social.jpg",
+          "alt": "Marisia's Granola social",
+          "space": true
+        },
+        {
+          "src": "img/granola/13-unboxing.jpg",
+          "alt": "Marisia's Granola unboxing"
+        },
+        {
+          "src": "img/granola/14-thanks.jpg",
+          "alt": "Marisia's Granola thanks"
+        }
+      ]
+    }
+  ]
+}
