@@ -1,5 +1,5 @@
 {
-  "photo": "",
+  "photo": "img/about/lina.jpg",
   "lead": "I'm Lina, a digital and UI/UX product designer based in Amsterdam, the city I've called home for the past eight years.",
   "paragraphs": [
     "I have a BSc in Technology of Graphic Arts from Athens University of Applied Sciences and an MSc in Digital Design from Hogeschool van Amsterdam. I've spent more than ten years working across branding, e-commerce, marketing and digital product design.",
@@ -8,28 +8,32 @@
   ],
   "experience": [
     {
-      "years": "2026",
-      "role": "Independent product designer",
-      "company": "Self initiated projects",
-      "tag": "Product · Brand",
-      "text": "Designing complete product case studies from research to high fidelity prototypes: Stayform, a white label hotel guest app, Luna, a companion app for people in cancer treatment, and a website for artist Maciej Król.",
-      "highlights": [
-        "Stayform",
-        "Luna",
-        "Maciej Król website"
-      ]
+      "years": "2026 - Present",
+      "role": "Freelance product and web designer",
+      "company": "Independent",
+      "tag": "Product · Web · Brand",
+      "text": "Freelance product and web design, like the Maciej Król website, alongside my own product case studies such as Stayform and Luna."
+    },
+    {
+      "years": "2026 - Present",
+      "role": "UI/UX Design Expert (Contractor)",
+      "company": "Micro1",
+      "tag": "AI training data",
+      "text": "Reviewing AI generated interfaces against UI/UX quality criteria, with feedback that helps improve the models."
     },
     {
       "years": "2020 - 2025",
-      "role": "Brand, visual and product design",
+      "role": "Design Lead (Product, Brand, UI/UX)",
       "company": "Experiencegift",
-      "tag": "Gifting · Travel · Booking",
-      "text": "Led brand, visual and product design for gifting, travel and booking platforms. Redesigned the booking platform and the gift card purchase flow, and designed a dedicated B2B page for companies buying gift cards. Worked closely with product, engineering and marketing, using Google Analytics and Hotjar insights shared by the marketing team.",
-      "highlights": [
-        "Booking platform redesign",
-        "Gift card purchase flow",
-        "B2B gift card page"
-      ]
+      "tag": "Travel · Gifting",
+      "text": "Grew from sole designer to Design Lead for four international travel and gifting brands: Flightgift, Hotelgift, Activitygift and Traingift."
+    },
+    {
+      "years": "2012 - 2018",
+      "role": "Senior Designer",
+      "company": "Webolution",
+      "tag": "Web design agency",
+      "text": "Designed websites, e-commerce and booking platforms for clients such as National Bank of Greece, Marriott and Best Western Hotels."
     }
   ],
   "education": [
@@ -38,16 +42,14 @@
       "role": "MSc Digital Design",
       "company": "Hogeschool van Amsterdam",
       "tag": "Amsterdam",
-      "text": "Master's in Digital Design. Luna started here as my Master's project and was later redesigned from the ground up.",
-      "highlights": []
+      "text": "Master's in Digital Design. Luna started here as my Master's project and was later redesigned from the ground up."
     },
     {
       "years": "",
       "role": "BSc Technology of Graphic Arts",
       "company": "Athens University of Applied Sciences",
       "tag": "Athens",
-      "text": "Bachelor's in the Technology of Graphic Arts, the foundation for my work in print, packaging and brand identity.",
-      "highlights": []
+      "text": "Bachelor's in the Technology of Graphic Arts, the foundation for my work in print, packaging and brand identity."
     }
   ],
   "capabilities": [

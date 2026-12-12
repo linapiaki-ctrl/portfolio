@@ -242,8 +242,8 @@ h1 .l{display:inline-block;color:color-mix(in srgb,var(--blue) calc(var(--t,0)*1
 .marq .tr{display:flex;width:max-content;will-change:transform}
 .marq .gp{display:flex;align-items:center;flex:none}
 .marq b{font-weight:inherit;white-space:nowrap;padding:0 .6em;transition:color .35s,-webkit-text-stroke-color .35s}
-.marq b.o{color:transparent;-webkit-text-stroke:1px color-mix(in srgb,var(--ink) 60%,transparent)}
-.marq b:hover{color:var(--blue);-webkit-text-stroke-color:var(--blue)}
+.marq b.o{color:var(--mute)}
+.marq b:hover{color:var(--blue)}
 .marq i{display:block;flex:none;width:.42em;height:.42em;color:var(--blue)}
 .marq i svg{display:block;width:100%;height:100%;animation:spin 7s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -521,8 +521,11 @@ h3{font-weight:500;font-size:clamp(24px,2.4vw,34px);letter-spacing:-.02em;line-h
 #aboutp .wrap{max-width:calc(1400px + 2 * clamp(16px,3.5vw,64px))}
 .ab-hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,96px);align-items:start;padding-bottom:clamp(24px,4vw,64px)}
 .ab-ph{margin:0;position:sticky;top:90px;aspect-ratio:4/5;border-radius:clamp(14px,1.6vw,24px);overflow:hidden;background:var(--card);animation:grow 1.3s .3s cubic-bezier(.2,.75,.2,1) both}
-.ab-ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.ab-ph img{width:100%;height:100%;object-fit:cover;object-position:58% 40%;display:block;filter:grayscale(1) contrast(1.06);transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.ab-ph::after{content:"";position:absolute;inset:0;background:#1c00dc;mix-blend-mode:color;opacity:0;transition:opacity .8s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+.ab-ph::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,transparent 40%,rgba(28,0,220,.35));mix-blend-mode:multiply;opacity:0;transition:opacity .8s;pointer-events:none}
 .ab-ph:hover img{transform:scale(1.04)}
+.ab-ph:hover::after{opacity:.85}.ab-ph:hover::before{opacity:1}
 .ab-mono{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(var(--dot) 1.2px,transparent 1.3px) 11px 11px/22px 22px,var(--tint)}
 .ab-mono b{font-size:clamp(90px,13vw,200px);font-weight:500;letter-spacing:-.07em;color:var(--blue);line-height:1}
 .ab-bio .big{margin-bottom:32px}
@@ -592,11 +595,12 @@ h3{font-weight:500;font-size:clamp(24px,2.4vw,34px);letter-spacing:-.02em;line-h
 <style>
 #dot,#ring{position:fixed;left:0;top:0;pointer-events:none;opacity:0}
 #dot{z-index:72;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--blue);transition:opacity .3s,background-color .3s}
-#ring{z-index:71;box-sizing:border-box;border:1.5px solid var(--blue);transition:border-color .3s}
+#ring{z-index:71;box-sizing:border-box;border:1.5px solid transparent;background:color-mix(in srgb,var(--ink) 9%,transparent);transition:border-color .35s,background-color .35s}
+#ring.ln{border-color:var(--blue);background:color-mix(in srgb,var(--blue) 5%,transparent)}
 html.cd #dot{opacity:1}
 html.cd,html.cd *{cursor:none!important}
 html.cd input,html.cd textarea{cursor:text!important}
-#dot.inv{background:#fff}#ring.inv{border-color:#fff}
+#dot.inv{background:#fff}#ring.inv{background:rgba(255,255,255,.18)}#ring.inv.ln{border-color:#fff;background:rgba(255,255,255,.08)}
 </style>
 <div id="ring" aria-hidden="true"></div><div id="dot" aria-hidden="true"></div>
 
@@ -678,14 +682,14 @@ if(fine){
   (function cl(){
     const k=reduce?1:.42;dX+=(mx-dX)*k;dY+=(my-dY)*k;
     const vx=mx-dX,vy=my-dY,sp=reduce?0:Math.min(Math.hypot(vx,vy)/26,.75),ang=Math.atan2(vy,vx);
-    let tX=mx,tY=my,tW=8,tH=8,tR=4,tO=0,ts=1;
-    if(onView||onTxt){ts=0}
+    let tX=mx,tY=my,tW=34,tH=34,tR=17,tO=1,ts=1,ln=false;
+    if(onView||onTxt){ts=0;tO=0}
     else if(hov&&hov.isConnected){const r=hov.getBoundingClientRect();
       if(r.width<=340&&r.height<=110){const p=7,ccx=r.left+r.width/2,ccy=r.top+r.height/2;tW=r.width+p*2;tH=r.height+p*2;tX=ccx+(mx-ccx)*.14;tY=ccy+(my-ccy)*.14;tR=Math.abs(tW-tH)<8?tW/2:Math.min(tH/2,18)}
-      else{tW=tH=44;tR=22}
-      tO=1;ts=.7}
+      else{tW=tH=46;tR=23}
+      tO=1;ts=.7;ln=true}
     if(down){tW*=.9;tH*=.9;ts*=.6}
-    const e=reduce?1:.2;rX+=(tX-rX)*e;rY+=(tY-rY)*e;rW+=(tW-rW)*e;rH+=(tH-rH)*e;rR+=(tR-rR)*e;rO+=(tO-rO)*.18;dS+=(ts-dS)*.25;
+    ring.classList.toggle('ln',ln);const e=reduce?1:(ln?.22:.14);rX+=(tX-rX)*e;rY+=(tY-rY)*e;rW+=(tW-rW)*e;rH+=(tH-rH)*e;rR+=(tR-rR)*e;rO+=(tO-rO)*.18;dS+=(ts-dS)*.25;
     ring.style.cssText=`width:${rW.toFixed(1)}px;height:${rH.toFixed(1)}px;border-radius:${rR.toFixed(1)}px;opacity:${(cOn?rO:0).toFixed(3)};transform:translate(${(rX-rW/2).toFixed(1)}px,${(rY-rH/2).toFixed(1)}px)`;
     dot.style.transform=`translate(${dX.toFixed(1)}px,${dY.toFixed(1)}px) rotate(${ang}rad) scale(${((1+sp)*dS).toFixed(3)},${((1-sp*.45)*dS).toFixed(3)})`;
     requestAnimationFrame(cl)})();
