@@ -57,3 +57,50 @@ collections:
                   - { name: poster, label: "Video poster image", widget: image, required: false }
                   - { name: alt, label: "Description", widget: string, required: false }
                   - { name: space, label: "Add space around it", widget: boolean, default: false }
+      - name: about
+        label: About page
+        file: data/about.json
+        format: json
+        fields:
+          - { name: photo, label: "Your photo", widget: image, required: false }
+          - { name: lead, label: "Intro sentence", widget: text }
+          - name: paragraphs
+            label: Paragraphs
+            widget: list
+            field: { name: text, label: Paragraph, widget: text }
+          - name: experience
+            label: Experience
+            label_singular: Job
+            widget: list
+            summary: "{{role}} · {{company}}"
+            fields:
+              - { name: years, label: Years, widget: string, required: false }
+              - { name: role, label: Role, widget: string }
+              - { name: company, label: "Company or school", widget: string }
+              - { name: tag, label: "Small label", widget: string, required: false }
+              - { name: text, label: Description, widget: text, required: false }
+              - name: highlights
+                label: Highlights
+                widget: list
+                required: false
+                field: { name: item, label: Highlight, widget: string }
+          - name: education
+            label: Education
+            label_singular: Study
+            widget: list
+            summary: "{{role}} · {{company}}"
+            fields:
+              - { name: years, label: Years, widget: string, required: false }
+              - { name: role, label: Role, widget: string }
+              - { name: company, label: "Company or school", widget: string }
+              - { name: tag, label: "Small label", widget: string, required: false }
+              - { name: text, label: Description, widget: text, required: false }
+              - name: highlights
+                label: Highlights
+                widget: list
+                required: false
+                field: { name: item, label: Highlight, widget: string }
+          - name: capabilities
+            label: Capabilities
+            widget: list
+            field: { name: item, label: Capability, widget: string }

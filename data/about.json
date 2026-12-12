@@ -1,0 +1,63 @@
+{
+  "photo": "",
+  "lead": "I'm Lina, a digital and UI/UX product designer based in Amsterdam, the city I've called home for the past eight years.",
+  "paragraphs": [
+    "I have a BSc in Technology of Graphic Arts from Athens University of Applied Sciences and an MSc in Digital Design from Hogeschool van Amsterdam. I've spent more than ten years working across branding, e-commerce, marketing and digital product design.",
+    "Over the past six years, I've led brand, visual and product design for gifting, travel and booking platforms. Working closely with product, engineering and marketing teams, I've shaped user journeys from discovery to checkout, keeping both user needs and business goals in mind.",
+    "I enjoy understanding the bigger picture and working through the details that make something clear and easy to use. I care about the small things: the spacing, the alignment and the feeling a design leaves behind."
+  ],
+  "experience": [
+    {
+      "years": "2026",
+      "role": "Independent product designer",
+      "company": "Self initiated projects",
+      "tag": "Product · Brand",
+      "text": "Designing complete product case studies from research to high fidelity prototypes: Stayform, a white label hotel guest app, Luna, a companion app for people in cancer treatment, and a website for artist Maciej Król.",
+      "highlights": [
+        "Stayform",
+        "Luna",
+        "Maciej Król website"
+      ]
+    },
+    {
+      "years": "Until 2025",
+      "role": "Brand, visual and product design",
+      "company": "Experiencegift",
+      "tag": "Gifting · Travel · Booking",
+      "text": "Led brand, visual and product design for gifting, travel and booking platforms. Redesigned the booking platform and the gift card purchase flow, and designed a dedicated B2B page for companies buying gift cards. Worked closely with product, engineering and marketing, using Google Analytics and Hotjar insights shared by the marketing team.",
+      "highlights": [
+        "Booking platform redesign",
+        "Gift card purchase flow",
+        "B2B gift card page"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "years": "",
+      "role": "MSc Digital Design",
+      "company": "Hogeschool van Amsterdam",
+      "tag": "Amsterdam",
+      "text": "Master's in Digital Design. Luna started here as my Master's project and was later redesigned from the ground up."
+    },
+    {
+      "years": "",
+      "role": "BSc Technology of Graphic Arts",
+      "company": "Athens University of Applied Sciences",
+      "tag": "Athens",
+      "text": "Bachelor's in the Technology of Graphic Arts, the foundation for my work in print, packaging and brand identity."
+    }
+  ],
+  "capabilities": [
+    "Product design",
+    "UI design",
+    "UX flows",
+    "Design systems",
+    "Prototyping",
+    "Web design",
+    "Brand identity",
+    "Packaging",
+    "Illustration",
+    "Responsive websites"
+  ]
+}
