@@ -185,8 +185,6 @@ h2{font-weight:500;font-size:clamp(28px,3vw,44px);letter-spacing:-.02em;line-hei
 .nr{display:flex;align-items:center;gap:clamp(14px,2.4vw,28px)}
 .top ul{display:flex;gap:clamp(14px,2.4vw,28px);list-style:none;margin:0;padding:0;font-size:14px}
 .top ul a{position:relative;padding:6px 0}
-.top ul a::after{content:"";position:absolute;left:0;bottom:2px;height:1px;width:100%;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
-.top ul a:hover::after{transform:scaleX(1);transform-origin:left}
 #mode{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer;padding:0;transition:border-color .3s}
 #mode:hover{border-color:var(--blue)}#mode:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 #mode svg{grid-area:1/1;transition:transform .5s cubic-bezier(.2,.7,.2,1),opacity .3s}
@@ -522,10 +520,10 @@ h3{font-weight:500;font-size:clamp(24px,2.4vw,34px);letter-spacing:-.02em;line-h
 .ab-hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,96px);align-items:start;padding-bottom:clamp(24px,4vw,64px)}
 .ab-ph{margin:0;position:sticky;top:90px;aspect-ratio:4/5;border-radius:clamp(14px,1.6vw,24px);overflow:hidden;background:var(--card);animation:grow 1.3s .3s cubic-bezier(.2,.75,.2,1) both}
 .ab-ph img{width:100%;height:100%;object-fit:cover;object-position:58% 40%;display:block;filter:grayscale(1) contrast(1.06);transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
-.ab-ph::after{content:"";position:absolute;inset:0;background:#1c00dc;mix-blend-mode:color;opacity:0;transition:opacity .8s cubic-bezier(.2,.7,.2,1);pointer-events:none}
-.ab-ph::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,transparent 40%,rgba(28,0,220,.35));mix-blend-mode:multiply;opacity:0;transition:opacity .8s;pointer-events:none}
-.ab-ph:hover img{transform:scale(1.04)}
-.ab-ph:hover::after{opacity:.85}.ab-ph:hover::before{opacity:1}
+.ab-ph::after{content:"";position:absolute;inset:0;background:#1c00dc;mix-blend-mode:color;opacity:0;transition:opacity .6s cubic-bezier(.2,.7,.2,1);pointer-events:none;
+ -webkit-mask-image:radial-gradient(circle var(--rr,170px) at var(--mx,50%) var(--my,50%),#000 0,rgba(0,0,0,.6) 45%,transparent 100%);mask-image:radial-gradient(circle var(--rr,170px) at var(--mx,50%) var(--my,50%),#000 0,rgba(0,0,0,.6) 45%,transparent 100%)}
+.ab-ph:hover img{transform:scale(1.03)}
+.ab-ph:hover::after{opacity:.9}
 .ab-mono{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(var(--dot) 1.2px,transparent 1.3px) 11px 11px/22px 22px,var(--tint)}
 .ab-mono b{font-size:clamp(90px,13vw,200px);font-weight:500;letter-spacing:-.07em;color:var(--blue);line-height:1}
 .ab-bio .big{margin-bottom:32px}
@@ -595,7 +593,7 @@ h3{font-weight:500;font-size:clamp(24px,2.4vw,34px);letter-spacing:-.02em;line-h
 <style>
 #dot,#ring{position:fixed;left:0;top:0;pointer-events:none;opacity:0}
 #dot{z-index:72;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--blue);transition:opacity .3s,background-color .3s}
-#ring{z-index:71;box-sizing:border-box;border:1.5px solid transparent;background:color-mix(in srgb,var(--ink) 9%,transparent);transition:border-color .35s,background-color .35s}
+#ring{z-index:71;box-sizing:border-box;border:1.5px solid transparent;background:color-mix(in srgb,var(--ink) 5%,transparent);transition:border-color .35s,background-color .35s}
 #ring.ln{border-color:var(--blue);background:color-mix(in srgb,var(--blue) 5%,transparent)}
 html.cd #dot{opacity:1}
 html.cd,html.cd *{cursor:none!important}
@@ -879,6 +877,9 @@ function renderAbout(){
    ${(A.capabilities||[]).length?`<section class="wrap ab-sec"><div class="lbl">Capabilities</div><h2>What I do</h2><ul class="caps rv">${A.capabilities.map(c=>`<li>${esc(c)}</li>`).join('')}</ul></section>`:''}
    <div class="wrap ab-end"><a class="nx" href="#work" data-cur><small>Selected work</small><strong>See the projects</strong></a></div>`;
   $$('#ab .facts strong[data-n]').forEach(el=>{delete el.dataset.done});
+  const ph=$('#ab .ab-ph');if(ph){let tx=50,ty=50,x=50,y=50,run=false;const go=()=>{x+=(tx-x)*.18;y+=(ty-y)*.18;ph.style.setProperty('--mx',x.toFixed(2)+'%');ph.style.setProperty('--my',y.toFixed(2)+'%');if(Math.abs(tx-x)+Math.abs(ty-y)>.05)requestAnimationFrame(go);else run=false};
+    ph.addEventListener('pointermove',e=>{const r=ph.getBoundingClientRect();tx=(e.clientX-r.left)/r.width*100;ty=(e.clientY-r.top)/r.height*100;if(!run){run=true;requestAnimationFrame(go)}});
+    ph.addEventListener('pointerenter',e=>{const r=ph.getBoundingClientRect();x=tx=(e.clientX-r.left)/r.width*100;y=ty=(e.clientY-r.top)/r.height*100;ph.style.setProperty('--mx',x+'%');ph.style.setProperty('--my',y+'%')})}
   $$('#ab .xl button').forEach(b=>b.addEventListener('click',()=>{const li=b.parentNode,o=!li.classList.contains('open');li.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}));
 }
 /* router with blue wipe */
