@@ -1,6 +1,6 @@
 {
   "photo": "img/about/lina.jpg",
-  "lead": "I'm Lina, a digital and UI/UX product designer based in Amsterdam, the city I've called home for the past eight years.",
+  "lead": "I'm a digital and UI/UX product designer based in Amsterdam.",
   "paragraphs": [
     "I have a BSc in Technology of Graphic Arts from Athens University of Applied Sciences and an MSc in Digital Design from Hogeschool van Amsterdam. I've spent more than ten years working across branding, e-commerce, marketing and digital product design.",
     "Over the past six years, I've led brand, visual and product design for gifting, travel and booking platforms. Working closely with product, engineering and marketing teams, I've shaped user journeys from discovery to checkout, keeping both user needs and business goals in mind.",
@@ -23,14 +23,14 @@
     },
     {
       "years": "2020 - 2025",
-      "role": "Design Lead (Product, Brand, UI/UX)",
+      "role": "UI/UX Product & Brand Designer",
       "company": "Experiencegift",
-      "tag": "Travel · Gifting",
-      "text": "Grew from sole designer to Design Lead for four international travel and gifting brands: Flightgift, Hotelgift, Activitygift and Traingift."
+      "tag": "Gifting · Travel · Booking",
+      "text": "Shaped product, brand and UI/UX for four international travel and gifting brands: Flightgift, Hotelgift, Activitygift and Traingift."
     },
     {
       "years": "2012 - 2018",
-      "role": "Senior Designer",
+      "role": "Web & Graphic Designer",
       "company": "Webolution",
       "tag": "Web design agency",
       "text": "Designed websites, e-commerce and booking platforms for clients such as National Bank of Greece, Marriott and Best Western Hotels."
@@ -38,14 +38,14 @@
   ],
   "education": [
     {
-      "years": "",
+      "years": "2019",
       "role": "MSc Digital Design",
       "company": "Hogeschool van Amsterdam",
       "tag": "Amsterdam",
       "text": "Master's in Digital Design. Luna started here as my Master's project and was later redesigned from the ground up."
     },
     {
-      "years": "",
+      "years": "2012",
       "role": "BSc Technology of Graphic Arts",
       "company": "Athens University of Applied Sciences",
       "tag": "Athens",

@@ -41,7 +41,100 @@
      "type": "brand",
      "label": "Identity",
      "src": "img/stayform/logo.svg",
-     "caption": "The Stayform logo, drawn straight from the original vector."
+     "caption": "An arched doorway inside an app icon: a welcome guests carry in their pocket. Bold “Stay” for the guest, light “form” for a product every hotel can shape to its own brand.",
+     "themes": [
+      {
+       "name": "Coastal Navy",
+       "bg": "#173b5c",
+       "a": "#c3d84e",
+       "b": "#3d7cab"
+      },
+      {
+       "name": "Desert Sand",
+       "bg": "#674930",
+       "a": "#e0a53f",
+       "b": "#b07a45"
+      },
+      {
+       "name": "Emerald Reserve",
+       "bg": "#1b594f",
+       "a": "#ecd77f",
+       "b": "#2f9a80"
+      },
+      {
+       "name": "Graphite Luxe",
+       "bg": "#25262a",
+       "a": "#c8b89a",
+       "b": "#5a5c66"
+      }
+     ]
+    },
+    {
+     "type": "impact",
+     "title": "A hotel app that hotels can make their own.",
+     "text": "A redesign of a guest app I first created in 2016, when it was used by real hotels in Greece. I brought it back as a refreshed white label product, and designed both sides of it: the guest app and the website that sells it to hotels.",
+     "role": [
+      {
+       "t": "Concept & strategy",
+       "d": "Defined the white label model: one product that hotel brands restyle with their own colours, type and imagery."
+      },
+      {
+       "t": "UX & flows",
+       "d": "Mapped the guest journey from booking to checkout, then wireframed and prototyped the key flows."
+      },
+      {
+       "t": "UI & design system",
+       "d": "Built the component library and four brand themes that swap without redesigning screens."
+      },
+      {
+       "t": "Icons & imagery",
+       "d": "Drew a custom set of 30 icons and art directed the imagery."
+      },
+      {
+       "t": "B2B website",
+       "d": "Designed the marketing site that explains Stayform to hotel owners."
+      }
+     ],
+     "stats": [
+      {
+       "n": "14",
+       "l": "screens in a clickable prototype"
+      },
+      {
+       "n": "30",
+       "l": "custom icons"
+      },
+      {
+       "n": "4",
+       "l": "brand themes from one system"
+      },
+      {
+       "n": "2",
+       "l": "products: guest app and B2B website"
+      }
+     ],
+     "tools": [
+      "Figma",
+      "Figma AI",
+      "Claude"
+     ],
+     "tests": [
+      {
+       "q": "Can a guest find and use their digital room key without help?",
+       "m": "Moderated test with 5 guests on the prototype",
+       "s": "4 of 5 unlock the door in under 10 seconds"
+      },
+      {
+       "q": "Can a hotel set up its own theme on its own?",
+       "m": "Interviews and a walkthrough with 3 hotel managers",
+       "s": "They can describe their branded app after one session"
+      },
+      {
+       "q": "Is the itinerary planner worth opening twice?",
+       "m": "Diary study during a weekend stay",
+       "s": "Guests return to it at least once a day"
+      }
+     ]
     },
     {
      "type": "statement",
@@ -322,38 +415,38 @@
          "to": "concierge"
         },
         {
-         "x": 5,
-         "y": 91,
+         "x": 1,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "home"
         },
         {
-         "x": 23,
-         "y": 91,
+         "x": 21,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "concierge"
         },
         {
          "x": 41,
-         "y": 91,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "key"
         },
         {
-         "x": 59,
-         "y": 91,
+         "x": 61,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "offers"
         },
         {
-         "x": 77,
-         "y": 91,
+         "x": 81,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "stay"
         }
        ]
@@ -366,10 +459,10 @@
        "src": "img/stayform/screens/stay.jpg",
        "spots": [
         {
-         "x": 2,
-         "y": 7,
-         "w": 20,
-         "h": 8,
+         "x": 3,
+         "y": 7.5,
+         "w": 14,
+         "h": 7,
          "to": "home"
         },
         {
@@ -380,38 +473,38 @@
          "to": "room"
         },
         {
-         "x": 5,
-         "y": 91,
+         "x": 1,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "home"
         },
         {
-         "x": 23,
-         "y": 91,
+         "x": 21,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "concierge"
         },
         {
          "x": 41,
-         "y": 91,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "key"
         },
         {
-         "x": 59,
-         "y": 91,
+         "x": 61,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "offers"
         },
         {
-         "x": 77,
-         "y": 91,
+         "x": 81,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "stay"
         }
        ]
@@ -424,10 +517,10 @@
        "src": "img/stayform/screens/key.jpg",
        "spots": [
         {
-         "x": 2,
-         "y": 7,
-         "w": 20,
-         "h": 8,
+         "x": 3,
+         "y": 7.5,
+         "w": 14,
+         "h": 7,
          "to": "home"
         },
         {
@@ -438,38 +531,38 @@
          "act": "unlock"
         },
         {
-         "x": 5,
-         "y": 91,
+         "x": 1,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "home"
         },
         {
-         "x": 23,
-         "y": 91,
+         "x": 21,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "concierge"
         },
         {
          "x": 41,
-         "y": 91,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "key"
         },
         {
-         "x": 59,
-         "y": 91,
+         "x": 61,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "offers"
         },
         {
-         "x": 77,
-         "y": 91,
+         "x": 81,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "stay"
         }
        ]
@@ -482,10 +575,10 @@
        "src": "img/stayform/screens/rooms.jpg",
        "spots": [
         {
-         "x": 2,
-         "y": 7,
-         "w": 20,
-         "h": 8,
+         "x": 3,
+         "y": 7.5,
+         "w": 14,
+         "h": 7,
          "to": "home"
         },
         {
@@ -496,38 +589,38 @@
          "to": "room"
         },
         {
-         "x": 5,
-         "y": 91,
+         "x": 1,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "home"
         },
         {
-         "x": 23,
-         "y": 91,
+         "x": 21,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "concierge"
         },
         {
          "x": 41,
-         "y": 91,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "key"
         },
         {
-         "x": 59,
-         "y": 91,
+         "x": 61,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "offers"
         },
         {
-         "x": 77,
-         "y": 91,
+         "x": 81,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "stay"
         }
        ]
@@ -540,10 +633,10 @@
        "src": "img/stayform/screens/room.jpg",
        "spots": [
         {
-         "x": 2,
-         "y": 7,
-         "w": 20,
-         "h": 8,
+         "x": 3,
+         "y": 7.5,
+         "w": 14,
+         "h": 7,
          "to": "rooms"
         },
         {
@@ -563,45 +656,45 @@
        "src": "img/stayform/screens/dining.jpg",
        "spots": [
         {
-         "x": 2,
-         "y": 7,
-         "w": 20,
-         "h": 8,
+         "x": 3,
+         "y": 7.5,
+         "w": 14,
+         "h": 7,
          "to": "home"
         },
         {
-         "x": 5,
-         "y": 91,
+         "x": 1,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "home"
         },
         {
-         "x": 23,
-         "y": 91,
+         "x": 21,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "concierge"
         },
         {
          "x": 41,
-         "y": 91,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "key"
         },
         {
-         "x": 59,
-         "y": 91,
+         "x": 61,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "offers"
         },
         {
-         "x": 77,
-         "y": 91,
+         "x": 81,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "stay"
         }
        ]
@@ -614,45 +707,45 @@
        "src": "img/stayform/screens/offers.jpg",
        "spots": [
         {
-         "x": 2,
-         "y": 7,
-         "w": 20,
-         "h": 8,
+         "x": 3,
+         "y": 7.5,
+         "w": 14,
+         "h": 7,
          "to": "home"
         },
         {
-         "x": 5,
-         "y": 91,
+         "x": 1,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "home"
         },
         {
-         "x": 23,
-         "y": 91,
+         "x": 21,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "concierge"
         },
         {
          "x": 41,
-         "y": 91,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "key"
         },
         {
-         "x": 59,
-         "y": 91,
+         "x": 61,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "offers"
         },
         {
-         "x": 77,
-         "y": 91,
+         "x": 81,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "stay"
         }
        ]
@@ -665,38 +758,38 @@
        "src": "img/stayform/screens/explore.jpg",
        "spots": [
         {
-         "x": 5,
-         "y": 91,
+         "x": 1,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "home"
         },
         {
-         "x": 23,
-         "y": 91,
+         "x": 21,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "concierge"
         },
         {
          "x": 41,
-         "y": 91,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "key"
         },
         {
-         "x": 59,
-         "y": 91,
+         "x": 61,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "offers"
         },
         {
-         "x": 77,
-         "y": 91,
+         "x": 81,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "stay"
         }
        ]
@@ -709,45 +802,45 @@
        "src": "img/stayform/screens/today.jpg",
        "spots": [
         {
-         "x": 2,
-         "y": 7,
-         "w": 20,
-         "h": 8,
+         "x": 3,
+         "y": 7.5,
+         "w": 14,
+         "h": 7,
          "to": "home"
         },
         {
-         "x": 5,
-         "y": 91,
+         "x": 1,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "home"
         },
         {
-         "x": 23,
-         "y": 91,
+         "x": 21,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "concierge"
         },
         {
          "x": 41,
-         "y": 91,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "key"
         },
         {
-         "x": 59,
-         "y": 91,
+         "x": 61,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "offers"
         },
         {
-         "x": 77,
-         "y": 91,
+         "x": 81,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "stay"
         }
        ]
@@ -760,45 +853,45 @@
        "src": "img/stayform/screens/beaches.jpg",
        "spots": [
         {
-         "x": 2,
-         "y": 7,
-         "w": 20,
-         "h": 8,
+         "x": 3,
+         "y": 7.5,
+         "w": 14,
+         "h": 7,
          "to": "home"
         },
         {
-         "x": 5,
-         "y": 91,
+         "x": 1,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "home"
         },
         {
-         "x": 23,
-         "y": 91,
+         "x": 21,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "concierge"
         },
         {
          "x": 41,
-         "y": 91,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "key"
         },
         {
-         "x": 59,
-         "y": 91,
+         "x": 61,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "offers"
         },
         {
-         "x": 77,
-         "y": 91,
+         "x": 81,
+         "y": 90,
          "w": 18,
-         "h": 8,
+         "h": 7.5,
          "to": "stay"
         }
        ]
@@ -811,10 +904,10 @@
        "src": "img/stayform/screens/wellness.jpg",
        "spots": [
         {
-         "x": 2,
-         "y": 7,
-         "w": 20,
-         "h": 8,
+         "x": 3,
+         "y": 7.5,
+         "w": 14,
+         "h": 7,
          "to": "home"
         },
         {
@@ -834,20 +927,15 @@
        "src": "img/stayform/screens/concierge.jpg",
        "spots": [
         {
-         "x": 2,
-         "y": 7,
-         "w": 20,
-         "h": 8,
+         "x": 3,
+         "y": 6.5,
+         "w": 14,
+         "h": 7,
          "to": "home"
         }
        ]
       }
      ]
-    },
-    {
-     "type": "image",
-     "src": "img/stayform/proposition.jpg",
-     "alt": "Stayform home screen icon on a phone"
     },
     {
      "type": "split",
@@ -1000,40 +1088,856 @@
      ]
     },
     {
-     "type": "themes",
-     "label": "Theming",
-     "title": "One product, every brand",
-     "text": "Stayform ships as a themable shell. A property supplies a logo, two brand colors and a type pairing. Every screen, chip, tab bar and empty state reskins from those tokens, with no bespoke build per hotel. Try the four reference skins.",
-     "items": [
+     "type": "sfweb",
+     "label": "Website",
+     "title": "A website that sells it to hotels",
+     "text": "Stayform also needed a home of its own: a B2B website that speaks to hotel groups, shows the product at work and turns interest into demo calls. Calm and editorial, and built from the same design tokens as the app.",
+     "pages": [
       {
-       "name": "Coastal Navy",
-       "desc": "Resort and beachfront properties",
-       "base": "#17375a",
-       "accent": "#c3d64a",
-       "src": "img/stayform/theme-navy.jpg"
+       "url": "stayform.com",
+       "alt": "Stayform website home page on desktop",
+       "speed": 0.11,
+       "player": {
+        "w": 1440,
+        "h": 4843,
+        "bg": "#eef3f7",
+        "sprite": "img/stayform/site-d.webp",
+        "sw": 2400.0,
+        "sh": 3790.0,
+        "secs": [
+         [
+          0,
+          108,
+          null
+         ],
+         [
+          108,
+          1096,
+          null
+         ],
+         [
+          1204,
+          184,
+          null
+         ],
+         [
+          1388,
+          1200,
+          "#12283d"
+         ],
+         [
+          2588,
+          1342,
+          null
+         ],
+         [
+          3930,
+          540,
+          null
+         ],
+         [
+          4470,
+          373,
+          "#16241f"
+         ]
+        ],
+        "items": [
+         [
+          0,
+          0,
+          1440,
+          108,
+          598.0,
+          3534.0,
+          1
+         ],
+         [
+          80,
+          180,
+          858,
+          232,
+          302.0,
+          3084.0,
+          0
+         ],
+         [
+          960,
+          200,
+          400,
+          213,
+          1436.0,
+          3084.0,
+          0
+         ],
+         [
+          80,
+          468,
+          1280,
+          640,
+          450.0,
+          810.0,
+          0
+         ],
+         [
+          80,
+          468,
+          1280,
+          640,
+          0.0,
+          1538.0,
+          0,
+          [
+           80,
+           468,
+           1280,
+           640
+          ]
+         ],
+         [
+          885,
+          483,
+          444,
+          808,
+          0.0,
+          0.0,
+          0,
+          [
+           80,
+           468,
+           1280,
+           640
+          ]
+         ],
+         [
+          680,
+          564,
+          300,
+          273,
+          0.0,
+          3084.0,
+          0
+         ],
+         [
+          1020,
+          914,
+          330,
+          154,
+          701.0,
+          3359.0,
+          0
+         ],
+         [
+          120,
+          914,
+          272,
+          230,
+          1162.0,
+          3084.0,
+          0
+         ],
+         [
+          511,
+          1208,
+          417,
+          16,
+          1876.0,
+          3673.0,
+          0
+         ],
+         [
+          80,
+          1263,
+          98,
+          20,
+          1669.0,
+          3673.0,
+          0
+         ],
+         [
+          307,
+          1265,
+          102,
+          16,
+          2295.0,
+          3673.0,
+          0
+         ],
+         [
+          540,
+          1266,
+          128,
+          15,
+          0.0,
+          3775.0,
+          0
+         ],
+         [
+          797,
+          1263,
+          105,
+          20,
+          1769.0,
+          3673.0,
+          0
+         ],
+         [
+          1033,
+          1266,
+          121,
+          15,
+          130.0,
+          3775.0,
+          0
+         ],
+         [
+          1286,
+          1270,
+          73,
+          14,
+          253.0,
+          3775.0,
+          0
+         ],
+         [
+          80,
+          1500,
+          699,
+          173,
+          0.0,
+          3359.0,
+          0
+         ],
+         [
+          961,
+          1571,
+          385,
+          100,
+          0.0,
+          3673.0,
+          0
+         ],
+         [
+          80,
+          1737,
+          302,
+          739,
+          446.0,
+          0.0,
+          0
+         ],
+         [
+          406,
+          1737,
+          302,
+          739,
+          750.0,
+          0.0,
+          0
+         ],
+         [
+          732,
+          1737,
+          302,
+          739,
+          1054.0,
+          0.0,
+          0
+         ],
+         [
+          1058,
+          1737,
+          302,
+          739,
+          1358.0,
+          0.0,
+          0
+         ],
+         [
+          80,
+          2708,
+          87,
+          14,
+          328.0,
+          3775.0,
+          0
+         ],
+         [
+          85,
+          2751,
+          596,
+          137,
+          0.0,
+          3534.0,
+          0
+         ],
+         [
+          80,
+          2954,
+          848,
+          440,
+          1282.0,
+          2180.0,
+          0
+         ],
+         [
+          944,
+          2954,
+          416,
+          440,
+          0.0,
+          2642.0,
+          0
+         ],
+         [
+          80,
+          3410,
+          440,
+          400,
+          418.0,
+          2642.0,
+          0
+         ],
+         [
+          536,
+          3410,
+          440,
+          400,
+          860.0,
+          2642.0,
+          0
+         ],
+         [
+          992,
+          3410,
+          368,
+          400,
+          1302.0,
+          2642.0,
+          0
+         ],
+         [
+          80,
+          3930,
+          1280,
+          460,
+          0.0,
+          2180.0,
+          0
+         ],
+         [
+          152,
+          4010,
+          440,
+          308,
+          1672.0,
+          2642.0,
+          0
+         ],
+         [
+          720,
+          4032,
+          448,
+          726,
+          0.0,
+          810.0,
+          0,
+          [
+           80,
+           3930,
+           1280,
+           460
+          ]
+         ],
+         [
+          819,
+          3980,
+          467,
+          732,
+          1662.0,
+          0.0,
+          0,
+          [
+           80,
+           3930,
+           1280,
+           460
+          ]
+         ],
+         [
+          80,
+          4542,
+          1280,
+          153,
+          1033.0,
+          3359.0,
+          0
+         ],
+         [
+          80,
+          4759,
+          1280,
+          44,
+          387.0,
+          3673.0,
+          0
+         ]
+        ]
+       }
       },
       {
-       "name": "Desert Sand",
-       "desc": "Warm earth palette for desert and heritage hotels",
-       "base": "#6b4a2d",
-       "accent": "#e0a63c",
-       "src": "img/stayform/theme-sand.jpg"
-      },
-      {
-       "name": "Emerald Reserve",
-       "desc": "Deep green and gold for lodges and reserves",
-       "base": "#0f3d31",
-       "accent": "#e8d27a",
-       "src": "img/stayform/theme-emerald.jpg"
-      },
-      {
-       "name": "Graphite Luxe",
-       "desc": "Neutral graphite for urban design hotels",
-       "base": "#25272c",
-       "accent": "#c8b996",
-       "src": "img/stayform/theme-graphite.jpg"
+       "label": "Brand previewer",
+       "title": "See it in your brand, live",
+       "text": "The site's strongest sales tool, built here as a working prototype. Pick a preset, type your hotel's name, upload a logo and choose a colour, a typeface and a corner style. The guest app restyles itself live, and every choice becomes a design token.",
+       "url": "stayform.com/brand-previewer",
+       "alt": "Working brand previewer prototype",
+       "speed": 0.11,
+       "proto": true
       }
      ]
+    },
+    {
+     "type": "sfresp",
+     "label": "Responsive",
+     "title": "Personalise your app",
+     "accent": "right from a phone.",
+     "text": "Hotel managers often browse between meetings, so every page was redesigned for a 390px screen. On mobile, personalisation becomes a guided five step flow: pick a preset, add a logo, then choose the colour, typeface and corners, with the live app always in view. Try it on the phone.",
+     "home": {
+      "alt": "Stayform website home page on mobile",
+      "caption": "Home, mobile",
+      "player": {
+       "w": 390,
+       "h": 5207,
+       "bg": "#eef3f7",
+       "sprite": "img/stayform/site-m.webp",
+       "sw": 1200.0,
+       "sh": 2004.0,
+       "secs": [
+        [
+         0,
+         43,
+         null
+        ],
+        [
+         43,
+         72,
+         null
+        ],
+        [
+         115,
+         1005,
+         null
+        ],
+        [
+         1120,
+         171,
+         null
+        ],
+        [
+         1291,
+         1010,
+         "#12283d"
+        ],
+        [
+         2301,
+         1956,
+         null
+        ],
+        [
+         4257,
+         589,
+         null
+        ],
+        [
+         4846,
+         361,
+         "#16241f"
+        ]
+       ],
+       "items": [
+        [
+         0,
+         0,
+         390,
+         43,
+         0.0,
+         1912.0,
+         1
+        ],
+        [
+         0,
+         43,
+         390,
+         72,
+         0.0,
+         1777.0,
+         1
+        ],
+        [
+         16,
+         143,
+         184,
+         14,
+         372.0,
+         1957.0,
+         0
+        ],
+        [
+         16,
+         187,
+         281,
+         140,
+         0.0,
+         1635.0,
+         0
+        ],
+        [
+         16,
+         355,
+         357,
+         61,
+         635.0,
+         1777.0,
+         0
+        ],
+        [
+         16,
+         445,
+         358,
+         56,
+         360.0,
+         1851.0,
+         0
+        ],
+        [
+         16,
+         511,
+         358,
+         59,
+         0.0,
+         1851.0,
+         0
+        ],
+        [
+         16,
+         594,
+         358,
+         470,
+         360.0,
+         585.0,
+         0
+        ],
+        [
+         16,
+         594,
+         358,
+         470,
+         720.0,
+         585.0,
+         0,
+         [
+          16,
+          594,
+          358,
+          470
+         ]
+        ],
+        [
+         87,
+         606,
+         327,
+         557,
+         392.0,
+         0.0,
+         0,
+         [
+          16,
+          594,
+          358,
+          470
+         ]
+        ],
+        [
+         2,
+         922,
+         180,
+         142,
+         1016.0,
+         1381.0,
+         0
+        ],
+        [
+         62,
+         1124,
+         265,
+         14,
+         558.0,
+         1957.0,
+         0
+        ],
+        [
+         16,
+         1166,
+         75,
+         15,
+         212.0,
+         1957.0,
+         0
+        ],
+        [
+         140,
+         1167,
+         81,
+         13,
+         1040.0,
+         1957.0,
+         0
+        ],
+        [
+         271,
+         1169,
+         102,
+         12,
+         210.0,
+         1991.0,
+         0
+        ],
+        [
+         16,
+         1213,
+         81,
+         15,
+         289.0,
+         1957.0,
+         0
+        ],
+        [
+         159,
+         1216,
+         97,
+         12,
+         314.0,
+         1991.0,
+         0
+        ],
+        [
+         317,
+         1220,
+         56,
+         11,
+         413.0,
+         1991.0,
+         0
+        ],
+        [
+         16,
+         1363,
+         124,
+         14,
+         825.0,
+         1957.0,
+         0
+        ],
+        [
+         16,
+         1403,
+         325,
+         109,
+         283.0,
+         1635.0,
+         0
+        ],
+        [
+         16,
+         1542,
+         340,
+         41,
+         392.0,
+         1912.0,
+         0
+        ],
+        [
+         0,
+         1613,
+         390,
+         583,
+         0.0,
+         0.0,
+         0
+        ],
+        [
+         0,
+         2223,
+         72,
+         6,
+         471.0,
+         1991.0,
+         0
+        ],
+        [
+         16,
+         2373,
+         87,
+         14,
+         951.0,
+         1957.0,
+         0
+        ],
+        [
+         19,
+         2411,
+         340,
+         79,
+         610.0,
+         1635.0,
+         0
+        ],
+        [
+         16,
+         2518,
+         358,
+         492,
+         0.0,
+         585.0,
+         0
+        ],
+        [
+         16,
+         3026,
+         358,
+         291,
+         360.0,
+         1079.0,
+         0
+        ],
+        [
+         16,
+         3333,
+         358,
+         252,
+         0.0,
+         1381.0,
+         0
+        ],
+        [
+         16,
+         3601,
+         358,
+         268,
+         720.0,
+         1079.0,
+         0
+        ],
+        [
+         16,
+         3885,
+         358,
+         300,
+         0.0,
+         1079.0,
+         0
+        ],
+        [
+         16,
+         4257,
+         358,
+         533,
+         721.0,
+         0.0,
+         0
+        ],
+        [
+         40,
+         4301,
+         241,
+         70,
+         392.0,
+         1777.0,
+         0
+        ],
+        [
+         40,
+         4401,
+         299,
+         41,
+         734.0,
+         1912.0,
+         0
+        ],
+        [
+         40,
+         4464,
+         310,
+         56,
+         720.0,
+         1851.0,
+         0
+        ],
+        [
+         40,
+         4540,
+         310,
+         250,
+         360.0,
+         1381.0,
+         0,
+         [
+          16,
+          4257,
+          358,
+          533
+         ]
+        ],
+        [
+         24,
+         4894,
+         210,
+         32,
+         0.0,
+         1957.0,
+         0
+        ],
+        [
+         24,
+         4962,
+         342,
+         152,
+         672.0,
+         1381.0,
+         0
+        ],
+        [
+         24,
+         5153,
+         208,
+         13,
+         0.0,
+         1991.0,
+         0
+        ]
+       ]
+      }
+     },
+     "steps": [
+      {
+       "name": "Preset"
+      },
+      {
+       "name": "Logo"
+      },
+      {
+       "name": "Colour"
+      },
+      {
+       "name": "Typeface"
+      },
+      {
+       "name": "Corners"
+      },
+      {
+       "name": "Done"
+      }
+     ],
+     "stepsCaption": "Brand previewer, mobile. Tap through it"
     },
     {
      "type": "image",
@@ -1197,8 +2101,75 @@
     {
      "type": "luHero",
      "word": "img/luna/wordmark.svg",
-     "phone": "img/luna/phone-hero.webp",
+     "phone": "img/luna/phone-hero-v3.webp",
      "alt": "Luna home screen: Hi Emma, you've got this! One day at a time"
+    },
+    {
+     "type": "impact",
+     "title": "Support that fits the energy you have today.",
+     "text": "Started as my MSc Digital Design project and redesigned from the ground up in 2026: research, UX, UI and the Luna character.",
+     "role": [
+      {
+       "t": "Research",
+       "d": "Interviews with patients and physiotherapists, competitor analysis and design research."
+      },
+      {
+       "t": "Strategy",
+       "d": "Problem framing, personas and journey mapping for both sides of care."
+      },
+      {
+       "t": "UX & flows",
+       "d": "User flows for check ins, planning, progress and the physio workflow, then wireframes."
+      },
+      {
+       "t": "UI & design system",
+       "d": "A calm visual language, components and accessible colour and type."
+      },
+      {
+       "t": "Illustration",
+       "d": "Created Luna, the sloth character, in a set of expressions used across the app."
+      }
+     ],
+     "stats": [
+      {
+       "n": "2",
+       "l": "connected apps: patient and physiotherapist"
+      },
+      {
+       "n": "7",
+       "l": "user flows mapped"
+      },
+      {
+       "n": "30",
+       "l": "custom icons"
+      },
+      {
+       "n": "6",
+       "l": "character illustrations"
+      }
+     ],
+     "tools": [
+      "Figma",
+      "Illustration",
+      "Claude"
+     ],
+     "tests": [
+      {
+       "q": "Can a tired patient log how they feel in under 30 seconds?",
+       "m": "Usability test of the mood check in with 5 patients",
+       "s": "Completed in under 30 seconds without typing"
+      },
+      {
+       "q": "Can a physiotherapist spot a pattern before the next visit?",
+       "m": "Task based test of the dashboard with 3 physiotherapists",
+       "s": "They find the right insight within one minute"
+      },
+      {
+       "q": "Does Luna feel supportive, not childish?",
+       "m": "Preference test of copy and illustrations",
+       "s": "Most participants describe the tone as calm or encouraging"
+      }
+     ]
     },
     {
      "type": "statement",
@@ -1383,6 +2354,39 @@
      ]
     },
     {
+     "type": "luBrand",
+     "label": "Identity",
+     "kicker": "Meet",
+     "word": "img/luna/wordmark.svg",
+     "title": "Friendly, recognisable and ownable.",
+     "text": "Luna listens to how you feel, helps you set realistic goals, remembers what matters and gently encourages you through the ups and downs of treatment. The rounded wordmark stays intact, while the “u” and three coral marks carry the identity into smaller spaces.",
+     "cards": [
+      {
+       "img": "img/luna/wordmark.svg",
+       "title": "Wordmark",
+       "text": "The full Luna lettering with its coral marks, kept clear and generous.",
+       "bg": "#fffaf6"
+      },
+      {
+       "img": "img/luna/symbol.svg",
+       "title": "Symbol",
+       "text": "The “u” becomes a compact standalone mark for small spaces.",
+       "bg": "#f0f4ea"
+      },
+      {
+       "img": "img/luna/appicon.svg",
+       "title": "App icon",
+       "text": "High contrast, friendly and recognisable at a glance.",
+       "bg": "#e8ecf7"
+      }
+     ],
+     "notif": {
+      "title": "Luna",
+      "text": "Take a breath, you've got this 💜",
+      "sloth": "img/luna/sloth5.svg"
+     }
+    },
+    {
      "type": "luSloth",
      "label": "The character",
      "title": "Why a sloth",
@@ -1450,26 +2454,280 @@
        "v": 0.82
       }
      ],
-     "pillars": [
+     "pillars": []
+    },
+    {
+     "type": "luHeart",
+     "label": "Brand values",
+     "title": "The heart of every Luna experience",
+     "cards": [
       {
-       "title": "Listen",
-       "text": "We tune in to how you feel, every day.",
-       "bg": "#e5eed9"
+       "t": "Listen",
+       "d": "We tune in to how you feel, every day.",
+       "bg": "#e9eedc",
+       "icon": "img/luna/i-ear.svg",
+       "img": "img/luna/h-listen.svg"
       },
       {
-       "title": "Adapt",
-       "text": "We adjust with you, because every day is different.",
-       "bg": "#fbe3d8"
+       "t": "Adapt",
+       "d": "We adjust with you, because every day is different.",
+       "bg": "#fcece6",
+       "icon": "leaf",
+       "img": "img/luna/h-adapt.svg"
       },
       {
-       "title": "Encourage",
-       "text": "We celebrate small wins and remind you of your strength.",
-       "bg": "#fdf1dc"
+       "t": "Encourage",
+       "d": "We celebrate small wins and remind you of your strength.",
+       "bg": "#fcf4e4",
+       "icon": "heart",
+       "img": "img/luna/h-encourage.svg"
       },
       {
-       "title": "Connect",
-       "text": "We bridge you and your care team, seamlessly.",
-       "bg": "#e6eaf3"
+       "t": "Connect",
+       "d": "We bridge you and your care team, seamlessly.",
+       "bg": "#e6eaf5",
+       "icon": "people",
+       "img": "img/luna/sloth3.svg",
+       "pair": true
+      }
+     ]
+    },
+    {
+     "type": "luSystem",
+     "label": "Design system",
+     "title": "Typography & colours",
+     "serif": {
+      "name": "PT Serif",
+      "role": "Headings",
+      "sample": "Luna moves with you, not against you. Some days ask for a walk in the park; others ask for nothing more than rest, and both are progress worth recording."
+     },
+     "sans": {
+      "name": "Carlito",
+      "role": "Interface & body",
+      "sample": "Every entry is a small act of noticing. Track how the day actually felt, share it with the person guiding your recovery, and let the pattern speak for itself."
+     },
+     "photo": "img/luna/flower.jpg",
+     "alt": "A smiling woman lying in a field of flowers, wearing a Luna sloth shirt",
+     "colors": [
+      {
+       "n": "Coral",
+       "h": "#ED8B6B"
+      },
+      {
+       "n": "Sage soft",
+       "h": "#E7ECDB"
+      },
+      {
+       "n": "Slate",
+       "h": "#5E78B0"
+      },
+      {
+       "n": "Peach",
+       "h": "#FBD9C6"
+      },
+      {
+       "n": "Sage",
+       "h": "#80AD7E"
+      },
+      {
+       "n": "Navy",
+       "h": "#263A6C"
+      }
+     ]
+    },
+    {
+     "type": "luIcons",
+     "label": "Icon gallery",
+     "title": "A soft, rounded icon set",
+     "text": "Every icon sits on a 24px grid with the same rounded stroke, so each screen speaks one quiet visual language. Hover to see them come alive.",
+     "icons": {
+      "home": [
+       "M10.8 38.5L43.25 10.5L75.7 38.5",
+       "M18 35V66.5C18 68.4 19.6 70 21.6 70H36V49H50.5V70H64.9C66.8 70 68.5 68.4 68.5 66.5V35"
+      ],
+      "journey": [
+       "M14.4 66.5V17.5",
+       "M14.4 66.5H72.1",
+       "M27 52.5L37.8 38.5L48.7 49L64.9 28"
+      ],
+      "calendar": [
+       "M16.2 17.5H70.3C72.3 17.5 73.9 19.1 73.9 21V66.5C73.9 68.4 72.3 70 70.3 70H16.2C14.2 70 12.6 68.4 12.6 66.5V21C12.6 19.1 14.2 17.5 16.2 17.5Z",
+       "M28.8 10.5V24.5",
+       "M57.7 10.5V24.5",
+       "M12.6 35H73.9"
+      ],
+      "chat": [
+       "M14.4 19.3C14.4 14.5 17.4 10.5 21.6 10.5H66.7C71.7 10.5 75.7 14.4 75.7 19.3V47.3C75.7 52.1 71.7 56 66.7 56H32.4L14.4 71.8Z"
+      ],
+      "profile": [
+       "M55.9 29.8C55.9 36.5 50.2 42 43.2 42C36.3 42 30.6 36.5 30.6 29.8C30.6 23 36.3 17.5 43.2 17.5C50.2 17.5 55.9 23 55.9 29.8Z",
+       "M16.2 71.8C16.2 57.3 28.3 45.5 43.3 45.5C58.2 45.5 70.3 57.3 70.3 71.8"
+      ],
+      "bell": [
+       "M21.6 29.8C21.6 18.2 31.3 8.8 43.2 8.8C55.2 8.8 64.9 18.2 64.9 29.8C64.9 45.9 71.4 50.1 72.1 52.5H14.4C15.1 50.1 21.6 45.9 21.6 29.8Z",
+       "M36 66.5C36 70.4 39.3 73.5 43.2 73.5C47.2 73.5 50.5 70.4 50.5 66.5"
+      ],
+      "heart": [
+       "M43.2 70C43.2 70 18 54.6 9 38.5C4 29.6 7.3 18.3 16.8 12.8C25.9 8 37.5 11.3 43.2 20.3C48.9 11.3 60.6 8 69.7 12.8C79.2 18.3 82.5 29.6 77.5 38.5C68.5 54.6 43.2 70 43.2 70Z"
+      ],
+      "diary": [
+       "M23.4 7H72.1V77H23.4C18.4 77 14.4 73.1 14.4 68.3V15.8C14.4 10.9 18.4 7 23.4 7Z",
+       "M28.8 24.5H61.3",
+       "M28.8 38.5H61.3"
+      ],
+      "fire": [
+       "M43.3 10.5C32.4 24.5 21.6 35 21.6 50.8C21.6 63.3 31.3 73.5 45.1 73.5C58 73.5 68.5 63.3 68.5 50.8C68.5 42 63.1 36.8 57.7 31.5C58.4 38.5 54.1 43.8 48.7 42C45.1 40.3 46.9 31.5 43.3 10.5Z"
+      ],
+      "lotus": [
+       "M43.2 73.5C25.2 73.5 14.4 64.1 14.4 50.8C14.4 50.8 28.8 54.3 43.2 66.5C57.7 54.3 72.1 50.8 72.1 50.8C72.1 64.1 61.3 73.5 43.2 73.5Z",
+       "M43.3 63C43.3 63 43.3 33.9 21.6 21C21.6 33.9 27 51.7 43.3 63Z",
+       "M43.3 63C43.3 63 43.3 33.9 64.9 21C64.9 33.9 59.5 51.7 43.3 63Z"
+      ],
+      "moon": [
+       "M72.1 51.4C67 54.2 61.3 56 54.8 56C36.4 56 21.6 41.6 21.6 23.8C21.6 17.8 23.4 12.2 26.3 7.3C14.4 12.9 7.2 24.8 7.2 38.5C7.2 57.8 23.4 73.5 43.3 73.5C59.1 73.5 72.6 63.6 77.5 49.8C75.7 50.4 73.9 51.1 72.1 51.4Z"
+      ],
+      "water": [
+       "M43.2 8.8C43.2 8.8 19.8 38.5 19.8 54.3C19.8 66.8 30.3 77 43.2 77C56.2 77 66.7 66.8 66.7 54.3C66.7 38.5 43.2 8.8 43.2 8.8Z"
+      ],
+      "activity": [
+       "M10.8 42H25.2L32.4 17.5L46.9 66.5L54.1 42H75.7"
+      ],
+      "body": [
+       "M50.8 15C50.8 19.1 47.4 22.4 43.2 22.4C39.1 22.4 35.7 19.1 35.7 15C35.7 11 39.1 7.7 43.2 7.7C47.4 7.7 50.8 11 50.8 15Z",
+       "M29.9 36.8C29.9 28 35.3 24.5 43.2 24.5C51.2 24.5 56.6 28 56.6 36.8V49H49.4V74.2C49.4 75.6 48.3 77 46.5 77H40C38.2 77 37.1 75.6 37.1 74.2V49H29.9Z"
+      ],
+      "book": [
+       "M10.8 21.7C10.8 21.7 23.4 17.5 43.3 23.4V65.4C23.4 59.5 10.8 63.7 10.8 63.7Z",
+       "M75.7 21.7C75.7 21.7 63.1 17.5 43.3 23.4V65.4C63.1 59.5 75.7 63.7 75.7 63.7Z"
+      ],
+      "clock": [
+       "M73.9 42C73.9 58.4 60.2 71.8 43.3 71.8C26.3 71.8 12.6 58.4 12.6 42C12.6 25.6 26.3 12.3 43.3 12.3C60.2 12.3 73.9 25.6 73.9 42Z",
+       "M43.3 26.3V43.8L55.9 50.8"
+      ],
+      "dumbbell": [
+       "M23.4 24.5V59.5",
+       "M63.1 24.5V59.5",
+       "M9 33.3V50.8",
+       "M77.5 33.3V50.8",
+       "M23.4 42H63.1"
+      ],
+      "camera": [
+       "M14.4 28H25.2L32.4 21H54.1L61.3 28H72.1C74 28 75.7 29.6 75.7 31.5V66.5C75.7 68.4 74 70 72.1 70H14.4C12.5 70 10.8 68.4 10.8 66.5V31.5C10.8 29.6 12.5 28 14.4 28Z",
+       "M55.9 45.5C55.9 52.3 50.2 57.8 43.2 57.8C36.3 57.8 30.6 52.3 30.6 45.5C30.6 38.7 36.3 33.3 43.2 33.3C50.2 33.3 55.9 38.7 55.9 45.5Z"
+      ],
+      "sun": [
+       "M57.7 42C57.7 49.7 51.2 56 43.3 56C35.3 56 28.8 49.7 28.8 42C28.8 34.3 35.3 28 43.3 28C51.2 28 57.7 34.3 57.7 42Z",
+       "M43.3 7V15.8",
+       "M43.3 68.3V77",
+       "M7.2 42H16.2",
+       "M70.3 42H79.3",
+       "M17.7 17.2L23.8 23.1",
+       "M62.7 60.9L68.8 66.9",
+       "M17.7 66.9L23.8 60.9",
+       "M62.7 23.1L68.8 17.2"
+      ],
+      "search": [
+       "M64.9 38.5C64.9 52 53.6 63 39.6 63C25.7 63 14.4 52 14.4 38.5C14.4 25 25.7 14 39.6 14C53.6 14 64.9 25 64.9 38.5Z",
+       "M73.9 71.7L58.4 56.7"
+      ],
+      "edit": [
+       "M14.4 70H28.8L66.7 33.2C69.4 30.6 69.4 26 66.7 23.4L62.4 19.2C59.6 16.6 55 16.6 52.3 19.2L14.4 56Z",
+       "M50.5 24.5L61.3 35"
+      ],
+      "sliders": [
+       "M14.4 24.5H50.5",
+       "M32.4 59.5H68.5",
+       "M68.5 24.5C68.5 28.4 65.3 31.5 61.3 31.5C57.3 31.5 54.1 28.4 54.1 24.5C54.1 20.6 57.3 17.5 61.3 17.5C65.3 17.5 68.5 20.6 68.5 24.5Z",
+       "M32.4 59.5C32.4 63.4 29.2 66.5 25.2 66.5C21.2 66.5 18 63.4 18 59.5C18 55.6 21.2 52.5 25.2 52.5C29.2 52.5 32.4 55.6 32.4 59.5Z"
+      ],
+      "send": [
+       "M77.5 8.8L39.6 45.5",
+       "M77.5 8.8L52.3 75.3L37.8 43.8L5.4 29.8Z"
+      ],
+      "check": [
+       "M18 45.5L32.4 59.5L68.5 24.5"
+      ]
+     }
+    },
+    {
+     "type": "luFlow",
+     "label": "User flow",
+     "title": "Seven journeys, two apps",
+     "text": "Mapping every path first kept the app small. Each flow ends in one clear moment of value.",
+     "rows": [
+      {
+       "n": "Onboarding & setup",
+       "s": [
+        "Home",
+        "Diary",
+        "Mood check in",
+        "Body scan"
+       ],
+       "c": "g"
+      },
+      {
+       "n": "Daily check in",
+       "s": [
+        "Exercise library",
+        "Exercise session",
+        "Chat with physio",
+        "Notifications",
+        "Streak & achievements"
+       ],
+       "c": "g"
+      },
+      {
+       "n": "Plan ahead",
+       "s": [
+        "Physio login",
+        "Patient list",
+        "Patient detail",
+        "Assign exercise",
+        "Physio schedule",
+        "Physio profile"
+       ],
+       "c": "b"
+      },
+      {
+       "n": "Track progress",
+       "s": [
+        "Home",
+        "Your journey",
+        "Your calendar",
+        "You"
+       ],
+       "c": "g"
+      },
+      {
+       "n": "Exercise & support",
+       "s": [
+        "Home",
+        "Add activity",
+        "Add appointment"
+       ],
+       "c": "g"
+      },
+      {
+       "n": "Physio workflow",
+       "s": [
+        "Splash",
+        "Welcome",
+        "Sign up",
+        "Connect to physio"
+       ],
+       "c": "g"
+      },
+      {
+       "n": "Luna AI insights",
+       "s": [
+        "Weekly reflection",
+        "Ask Luna",
+        "Insight detail",
+        "Appointment summary",
+        "Clinician AI summary"
+       ],
+       "c": "b",
+       "ai": true
       }
      ]
     },
@@ -1478,7 +2736,7 @@
      "label": "UI design",
      "title": "Built for the hardest days",
      "text": "Mood, body and activity logging avoid heavy forms. The interaction is tappable, visual and forgiving.",
-     "phone": "img/luna/phone-mood.webp",
+     "phone": "img/luna/phone-mood-v3.webp",
      "alt": "Mood check-in screen: How are you feeling today?",
      "words": [
       "Adventurous",
@@ -1509,10 +2767,521 @@
       "Calm",
       "Grateful"
      ]
+    },
+    {
+     "type": "luJourney",
+     "label": "Patient app",
+     "title": "From hello to a full recovery picture",
+     "text": "Three steps to get started, one calm home, and a diary that turns everyday moments into something a physiotherapist can actually use.",
+     "tabs": [
+      {
+       "n": "Onboarding",
+       "d": "A warm welcome, a short sign up and a 6 digit code that links the patient to their physiotherapist.",
+       "p": [
+        [
+         "img/luna/p-on1-v3.webp",
+         "Welcome screen: Hello, glad you're here"
+        ],
+        [
+         "img/luna/p-on2-v3.webp",
+         "Create your account"
+        ],
+        [
+         "img/luna/p-on3-v3.webp",
+         "Connect with your physiotherapist"
+        ]
+       ]
+      },
+      {
+       "n": "Home",
+       "d": "Today's goals, the body map, the diary, the next session and the streak, all on one calm screen.",
+       "p": [
+        [
+         "img/luna/phone-home-v3.webp",
+         "Home: Good morning, Alex"
+        ]
+       ],
+       "scroll": {
+        "content": "img/luna/home-content-v4.webp",
+        "tab": "img/luna/home-tab.webp",
+        "alt": "Home: Good morning, Alex. Scroll inside the screen to see today's journey, body map, diary, next session and streak."
+       }
+      },
+      {
+       "n": "Recovery picture",
+       "d": "The diary, the body map and a health snapshot build a shared picture of how recovery really feels.",
+       "p": [
+        [
+         "img/luna/p-rc1-v3.webp",
+         "Diary: Glad to see you"
+        ],
+        [
+         "img/luna/p-rc2-v3.webp",
+         "Body map: How do you experience your body today?"
+        ],
+        [
+         "img/luna/p-rc3-v3.webp",
+         "Profile with health snapshot"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "luEngage",
+     "label": "Stay engaged",
+     "title": "Small wins, every day",
+     "text": "Guided exercises, gentle reminders and a streak that celebrates showing up, not performing.",
+     "sloth": "img/luna/sloth3.svg",
+     "steps": [
+      "Slowly rotate your shoulders backward, keeping your spine straight and chin level.",
+      "Breathe in through your nose and let your shoulders drop as you breathe out.",
+      "Gently tilt your head to one side and hold for a few calm breaths.",
+      "Roll your shoulders forward five times, then rest your hands on your knees.",
+      "Close your eyes and notice how your body feels right now."
+     ],
+     "list": [
+      [
+       "Gentle Morning Stretch",
+       "Stretching · 8 min · Beginner"
+      ],
+      [
+       "Shoulder Mobility",
+       "Strength · 12 min · Beginner"
+      ],
+      [
+       "Core Stability",
+       "Strength · 15 min · Intermediate"
+      ],
+      [
+       "Balance & Posture",
+       "Balance · 10 min · Beginner"
+      ]
+     ],
+     "photo": "img/luna/sofa.jpg",
+     "alt": "A woman relaxing on a sofa, checking her week in the Luna app",
+     "notes": [
+      [
+       "Physiotherapy session tomorrow at 10:00 AM",
+       "Mon"
+      ],
+      [
+       "New exercise added to your plan",
+       "Sun"
+      ]
+     ],
+     "streak": "img/luna/phone-streak-v3.webp",
+     "cheer": "img/luna/h-encourage.svg",
+     "bubble": "You're doing great!"
+    },
+    {
+     "type": "luPhysio",
+     "label": "Luna Care · Physio app",
+     "title": "A shared picture before the next visit.",
+     "text": "Instead of asking patients to remember everything later, Luna makes the in between moments visible while they are still useful.",
+     "p": [
+      [
+       "img/luna/p-ph3-v3.webp",
+       "Luna Care login for physiotherapists"
+      ],
+      [
+       "img/luna/phone-physio-list-v3.webp",
+       "Dashboard: Good morning, Dr. Osei"
+      ],
+      [
+       "img/luna/phone-physio-detail-v3.webp",
+       "Patient profile with weekly activity"
+      ],
+      [
+       "img/luna/p-ph4-v3.webp",
+       "Assign exercise to a patient plan"
+      ]
+     ]
+    },
+    {
+     "type": "luDots",
+     "label": "Luna AI",
+     "title": "Luna connects the dots",
+     "text": "A weekly reflection turns check ins into gentle, plain language insights, and a clinic campaign brings Luna to the waiting room.",
+     "phone": "img/luna/p-ai-v3.webp",
+     "alt": "Your week with Luna: weekly insights",
+     "posters": "img/luna/posters.jpg",
+     "palt": "Three Luna posters in a clinic waiting room"
     }
    ],
    "nocover": true,
-   "hero": "img/luna/header.jpg"
+   "hero": "img/luna/cover.jpg",
+   "featured": true
+  },
+  {
+   "id": "promises",
+   "title": "Promises",
+   "subtitle": "City exchange app",
+   "cover": "img/promises/cover.jpg",
+   "summary": "A city exchange where help is paid in credits, not cash. Mobile app, landing page and brand.",
+   "intro": "Promises is a city exchange where people ask for practical help or pass on useful things, and pay in credits, not cash. Receive now, contribute later.",
+   "nocover": true,
+   "meta": [],
+   "blocks": [
+    {
+     "type": "prHero",
+     "src": "img/promises/cover.jpg",
+     "alt": "A hand holding a phone showing the Promises Discover screen",
+     "year": "2026",
+     "meta": [
+      {
+       "label": "Project",
+       "value": [
+        "Mobile app and landing page for a",
+        "city exchange where help",
+        "is paid in credits, not cash."
+       ]
+      },
+      {
+       "label": "Design tools",
+       "value": [
+        "Figma",
+        "Figma AI imagery",
+        "Claude"
+       ]
+      },
+      {
+       "label": "Scope",
+       "value": [
+        "Mobile app",
+        "Landing page",
+        "Branding",
+        "Design system"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "prNav",
+     "items": [
+      {
+       "label": "About",
+       "to": "pr-about"
+      },
+      {
+       "label": "Branding",
+       "to": "pr-brand"
+      },
+      {
+       "label": "Mobile App",
+       "to": "pr-app"
+      },
+      {
+       "label": "Website",
+       "to": "pr-web"
+      }
+     ]
+    },
+    {
+     "type": "prAbout",
+     "label": "From the project brief",
+     "quoteA": "“Show how we made an unfamiliar exchange understandable,",
+     "quoteB": "how someone chooses another member, and what happens when a transaction fails.”",
+     "text": [
+      "Promises is a city exchange. People ask for practical help or pass on useful things, earn credits by contributing, and spend those credits with anyone nearby.",
+      "A small, clearly explained allowance lets a new member receive help before they have earned anything. No fees, no cash, no bidding, no public scores."
+     ],
+     "facts": [
+      {
+       "label": "Project name",
+       "value": "Promises"
+      },
+      {
+       "label": "Location",
+       "value": "Oud-West, Amsterdam"
+      },
+      {
+       "label": "Platform",
+       "value": "iOS app + web"
+      },
+      {
+       "label": "Year",
+       "value": "2026"
+      }
+     ]
+    },
+    {
+     "type": "impact",
+     "title": "Making an unfamiliar exchange feel obvious.",
+     "text": "A concept project from my own brief: I designed the credit model, the app, the brand and the landing page.",
+     "role": [
+      {
+       "t": "Concept & credit model",
+       "d": "Designed how credits are reserved, moved and explained, including a clear negative balance."
+      },
+      {
+       "t": "UX & writing",
+       "d": "Flows for asking, agreeing, confirming and reviewing, with copy that tells the truth about balances."
+      },
+      {
+       "t": "UI & design system",
+       "d": "Core screens, components and states for tasks and items in one system."
+      },
+      {
+       "t": "Brand identity",
+       "d": "Name, symbol, colour and type: Good things go around."
+      },
+      {
+       "t": "Landing page",
+       "d": "A one scroll website that explains the idea, the credits and the trust signals."
+      }
+     ],
+     "stats": [
+      {
+       "n": "12",
+       "l": "core app screens"
+      },
+      {
+       "n": "1",
+       "l": "landing page for desktop and tablet"
+      },
+      {
+       "n": "4",
+       "l": "app destinations"
+      },
+      {
+       "n": "8",
+       "l": "features left out on purpose"
+      }
+     ],
+     "tools": [
+      "Figma",
+      "Figma AI",
+      "Claude"
+     ],
+     "tests": [
+      {
+       "q": "Do new members understand a −20 balance before they agree?",
+       "m": "Test of the agreement screen with 5 people",
+       "s": "4 of 5 explain the obligation in their own words"
+      },
+      {
+       "q": "Would people accept credits instead of cash?",
+       "m": "10 short interviews in Oud-West",
+       "s": "Most see something they would offer and something they would ask for"
+      },
+      {
+       "q": "Which trust signals make people say yes?",
+       "m": "Card sort of profile details with 8 people",
+       "s": "A clear top three that the profile leads with"
+      }
+     ]
+    },
+    {
+     "type": "prChallenge",
+     "titleA": "An unfamiliar exchange",
+     "titleB": "has to feel obvious.",
+     "text": "Three questions every new member asks, and how the design answers each of them.",
+     "items": [
+      {
+       "q": "How do credits work?",
+       "t": "People have never paid someone in “credits”. Vague units make people anxious about what they owe.",
+       "a": "One plain explanation, signed balances and the same number on every screen."
+      },
+      {
+       "q": "Who should I let in?",
+       "t": "Choosing a stranger for a task in your home needs evidence, not a badge or a score.",
+       "a": "Completed exchanges, reviews, membership date and honest verification labels."
+      },
+      {
+       "q": "What if it goes wrong?",
+       "t": "A no show or a broken lamp can’t leave someone’s credits in limbo.",
+       "a": "Reserve on agreement, transfer only on confirmation, report and support inside every exchange."
+      }
+     ],
+     "hypothesis": "People will accept credits for useful local contributions if they understand the obligation and can see relevant ways to use what they earn."
+    },
+    {
+     "type": "prCirculation",
+     "label": "How credits circulate",
+     "titleA": "Help doesn’t have to go back",
+     "titleB": "to the same person.",
+     "text": "Alex contributes to Noor, not to Sam who helped them. Credits travel around the city, and every completed exchange keeps the total at zero.",
+     "steps": [
+      {
+       "t": "Everyone starts",
+       "n": "0 · 0 · 0"
+      },
+      {
+       "t": "Sam helps Alex assemble a shelf",
+       "n": "20 credits"
+      },
+      {
+       "t": "Sam gets Noor’s used lamp",
+       "n": "20 credits"
+      },
+      {
+       "t": "Alex helps Noor with a task",
+       "n": "20 credits"
+      }
+     ]
+    },
+    {
+     "type": "prReserve",
+     "label": "Reserve, then transfer",
+     "titleA": "Held on agreement.",
+     "titleB": "Moved only once.",
+     "text": "When Alex accepts Sam’s offer, 20 credits of Alex’s capacity are reserved. The balance stays 0 while the work is pending. Only after Sam marks it done and Alex confirms do balances change, exactly once.",
+     "formula": "Available = balance − minimum balance (−20) − reservations",
+     "steps": [
+      {
+       "t": "Before agreement",
+       "b": 0,
+       "r": 0,
+       "a": 20,
+       "c": "A new member can receive up to 20 credits of help before earning anything."
+      },
+      {
+       "t": "Accepts Sam’s offer",
+       "b": 0,
+       "r": 20,
+       "a": 0,
+       "c": "20 credits are reserved. Nothing has moved yet."
+      },
+      {
+       "t": "Confirms completion",
+       "b": -20,
+       "r": 0,
+       "a": 0,
+       "c": "The credits move once, when Alex confirms the work is done."
+      },
+      {
+       "t": "Earns 20 credits later",
+       "b": 0,
+       "r": 0,
+       "a": 20,
+       "c": "Helping someone else brings the balance back to zero."
+      }
+     ]
+    },
+    {
+     "type": "prBrand",
+     "titleA": "A symbol for giving and receiving,",
+     "titleB": "made of two offset arches.",
+     "colors": [
+      {
+       "name": "Plum",
+       "hex": "#652d90",
+       "ink": "#e6d7f3"
+      },
+      {
+       "name": "Tangerine",
+       "hex": "#ff743d",
+       "ink": "#5a1f05"
+      },
+      {
+       "name": "Pale lilac",
+       "hex": "#f4edfa",
+       "ink": "#6b6875"
+      },
+      {
+       "name": "Charcoal",
+       "hex": "#27212e",
+       "ink": "#c9c5d1"
+      }
+     ]
+    },
+    {
+     "type": "prApp",
+     "titleA": "Know who’s around,",
+     "titleB": "ask for a hand.",
+     "screen": "Discover screen",
+     "noteA": "See what people need nearby, the reward and the distance.",
+     "noteB": "Commit only when it fits your day.",
+     "sideA": "Local first.",
+     "sideB": "Commitment second.",
+     "scroll": "img/promises/discover-scroll.webp",
+     "tabbar": "img/promises/tabbar.webp",
+     "alt": "The Discover screen: A little help. A lot closer.",
+     "photo": "img/promises/bookshelf.jpg",
+     "noor": "img/promises/noor.jpg",
+     "sam": "img/promises/sam.jpg"
+    },
+    {
+     "type": "prPhoto",
+     "src": "img/promises/confirm.jpg",
+     "alt": "The Promises receipt screen on a phone: Good things go around.",
+     "l1": "Mobile app",
+     "l2": "Receipt and review",
+     "light": true,
+     "titleA": "Confirm, then it moves.",
+     "titleB": "Nothing transfers early.",
+     "text": "Credits are reserved when you agree and move once, when you confirm the work is done. Then a receipt, a review and a way to earn them back nearby.",
+     "cut": "img/promises/confirm-phone.webp",
+     "bg": "img/promises/confirm-bg.jpg"
+    },
+    {
+     "type": "prDecisions",
+     "titleA": "Keep the promise.",
+     "titleB": "Simplify the mechanics.",
+     "items": [
+      {
+       "t": "Local scope",
+       "d": "Small household tasks and local pickup. Area and approximate distance in public; the exact place only after agreement."
+      },
+      {
+       "t": "One exchange system",
+       "d": "Tasks and items share profiles, messages, agreement, confirmation and receipts. Different details, not separate products."
+      },
+      {
+       "t": "Agreed rewards",
+       "d": "The requester sets the reward. Helpers reply with availability. Any change needs both people. No bidding wars."
+      },
+      {
+       "t": "Visible trust evidence",
+       "d": "Completed exchanges, reviews, membership date and accurately labelled verification. An honest new member state."
+      },
+      {
+       "t": "Clear credit language",
+       "d": "“Promise credits” explained once, then simply “credits”. Signed balances; negative values explained in plain words."
+      },
+      {
+       "t": "Human support",
+       "d": "Cancel and report inside every exchange. Disputes get a visible status and a route to a person."
+      }
+     ],
+     "out": [
+      "Trust scores",
+      "Leaderboards",
+      "Bidding",
+      "Cash outs",
+      "Euro conversion",
+      "Platform fees",
+      "Subscriptions",
+      "AI matching"
+     ]
+    },
+    {
+     "type": "prWeb",
+     "t1A": "Asks, offers and credits,",
+     "t1B": "all on one page.",
+     "t2A": "A front door for the whole city,",
+     "t2B": "shown on desktop.",
+     "tablet": "img/promises/tablet-crop.jpg",
+     "laptop": "img/promises/laptop.jpg",
+     "landing": "img/promises/landing.jpg",
+     "noor": "img/promises/noor.jpg"
+    },
+    {
+     "type": "prClose",
+     "credits": [
+      {
+       "label": "Concept, UX & visual design",
+       "value": "Lina"
+      },
+      {
+       "label": "Imagery",
+       "value": "Figma AI, generated for this concept"
+      }
+     ]
+    }
+   ],
+   "featured": true
   },
   {
    "id": "popcorn-girl",
@@ -1604,7 +3373,8 @@
      ]
     }
    ],
-   "bare": true
+   "bare": true,
+   "featured": false
   },
   {
    "id": "marisias-granola",
@@ -1689,7 +3459,8 @@
      "seamless": true
     }
    ],
-   "bare": true
+   "bare": true,
+   "featured": false
   }
  ]
 }
