@@ -177,5 +177,6 @@ collections:
             fields:
               - { name: label, label: Name, widget: string }
               - { name: url, label: "Link", widget: string }
+          - { name: formKey, label: "Form key from web3forms.com", widget: string, required: false, hint: "Messages are emailed to you through Web3Forms. Leave empty to use Netlify Forms." }
           - { name: thanksTitle, label: "Thank you title", widget: string }
           - { name: thanksText, label: "Thank you text", widget: string }
