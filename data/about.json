@@ -1,4 +1,57 @@
 {
+  "greeting": "Hi, I'm Lina.",
+  "status": "Open to new roles and freelance work",
+  "intro": "Born in Greece, based in Amsterdam since 2018. When I'm not designing, you'll find me on long walks, at festivals, in galleries, behind a camera or looking after my plants. I play the piano, travel whenever I can, and I'm a true night owl: my best ideas tend to arrive after midnight.",
+  "route": [
+    {
+      "label": "Athens",
+      "title": "Where it started",
+      "text": "BSc in Technology of Graphic Arts.",
+      "photo": ""
+    },
+    {
+      "label": "2012",
+      "title": "Webolution",
+      "text": "Websites, e-commerce and booking platforms for Greek and international brands.",
+      "photo": ""
+    },
+    {
+      "label": "2018",
+      "title": "Moved to Amsterdam",
+      "text": "A new city that quickly became home.",
+      "photo": ""
+    },
+    {
+      "label": "2019",
+      "title": "MSc Digital Design",
+      "text": "Back in the classroom at the Amsterdam University of Applied Sciences, where Luna began.",
+      "photo": ""
+    },
+    {
+      "label": "2020",
+      "title": "Experiencegift",
+      "text": "The first designer on the team, growing with the product and the brands.",
+      "photo": ""
+    },
+    {
+      "label": "2024",
+      "title": "Design Lead",
+      "text": "Leading product, brand and UI/UX for four travel and gifting brands.",
+      "photo": ""
+    },
+    {
+      "label": "2026",
+      "title": "Freelance and micro1",
+      "text": "Client work, AI interface reviews and my own product case studies.",
+      "photo": ""
+    },
+    {
+      "label": "Today",
+      "title": "Amsterdam",
+      "text": "52°22′N 04°54′E. Open to new roles and projects.",
+      "photo": "img/about/portrait.jpg"
+    }
+  ],
   "lead": "I'm a digital and UI/UX product designer based in Amsterdam.",
   "paragraphs": [
     "I have a BSc in Technology of Graphic Arts from Athens University of Applied Sciences and an MSc in Digital Design from Hogeschool van Amsterdam. I've spent more than ten years working across branding, e-commerce, marketing and digital product design.",
@@ -11,28 +64,32 @@
       "role": "Freelance product and web designer",
       "company": "Independent",
       "tag": "Product · Web · Brand",
-      "text": "Freelance product and web design, like the Maciej Król website, alongside my own product case studies such as Stayform and Luna."
+      "text": "Freelance product and web design, like the Maciej Król website, alongside my own product case studies such as Stayform and Luna.",
+      "highlights": []
     },
     {
       "years": "2026 - Present",
       "role": "UI/UX Design Expert (Contractor)",
       "company": "Micro1",
       "tag": "AI training data",
-      "text": "Reviewing AI generated interfaces against UI/UX quality criteria, with feedback that helps improve the models."
+      "text": "Reviewing AI generated interfaces against UI/UX quality criteria, with feedback that helps improve the models.",
+      "highlights": []
     },
     {
       "years": "2020 - 2025",
       "role": "UI/UX Product & Brand Designer",
       "company": "Experiencegift",
       "tag": "Gifting · Travel · Booking",
-      "text": "Shaped product, brand and UI/UX for four international travel and gifting brands: Flightgift, Hotelgift, Activitygift and Traingift."
+      "text": "Shaped product, brand and UI/UX for four international travel and gifting brands: Flightgift, Hotelgift, Activitygift and Traingift.",
+      "highlights": []
     },
     {
       "years": "2012 - 2018",
       "role": "Web & Graphic Designer",
       "company": "Webolution",
       "tag": "Web design agency",
-      "text": "Designed websites, e-commerce and booking platforms for clients such as National Bank of Greece, Marriott and Best Western Hotels."
+      "text": "Designed websites, e-commerce and booking platforms for clients such as National Bank of Greece, Marriott and Best Western Hotels.",
+      "highlights": []
     }
   ],
   "education": [
@@ -41,14 +98,16 @@
       "role": "MSc Digital Design",
       "company": "Hogeschool van Amsterdam",
       "tag": "Amsterdam",
-      "text": "Master's in Digital Design. Luna started here as my Master's project and was later redesigned from the ground up."
+      "text": "Master's in Digital Design. Luna started here as my Master's project and was later redesigned from the ground up.",
+      "highlights": []
     },
     {
       "years": "2012",
       "role": "BSc Technology of Graphic Arts",
       "company": "Athens University of Applied Sciences",
       "tag": "Athens",
-      "text": "Bachelor's in the Technology of Graphic Arts, the foundation for my work in print, packaging and brand identity."
+      "text": "Bachelor's in the Technology of Graphic Arts, the foundation for my work in print, packaging and brand identity.",
+      "highlights": []
     }
   ],
   "capabilities": [
@@ -63,108 +122,70 @@
     "Illustration",
     "Responsive websites"
   ],
-  "greeting": "Hi, I'm Lina.",
-  "status": "Open to new roles and freelance work",
-  "intro": "Born in Greece, based in Amsterdam since 2018. When I'm not designing, you'll find me on long walks, at festivals, in galleries, behind a camera or looking after my plants. I play the piano, travel whenever I can, and I'm a true night owl: my best ideas tend to arrive after midnight.",
-  "route": [
-    {
-      "label": "Athens",
-      "title": "Where it started",
-      "text": "BSc in Technology of Graphic Arts."
-    },
-    {
-      "label": "2012",
-      "title": "Webolution",
-      "text": "Websites, e-commerce and booking platforms for Greek and international brands."
-    },
-    {
-      "label": "2018",
-      "title": "Moved to Amsterdam",
-      "text": "A new city that quickly became home."
-    },
-    {
-      "label": "2019",
-      "title": "MSc Digital Design",
-      "text": "Back in the classroom at the Amsterdam University of Applied Sciences, where Luna began."
-    },
-    {
-      "label": "2020",
-      "title": "Experiencegift",
-      "text": "The first designer on the team, growing with the product and the brands."
-    },
-    {
-      "label": "2024",
-      "title": "Design Lead",
-      "text": "Leading product, brand and UI/UX for four travel and gifting brands."
-    },
-    {
-      "label": "2026",
-      "title": "Freelance and micro1",
-      "text": "Client work, AI interface reviews and my own product case studies."
-    },
-    {
-      "label": "Today",
-      "title": "Amsterdam",
-      "text": "52°22′N 04°54′E. Open to new roles and projects.",
-      "photo": "img/about/portrait.jpg"
-    }
-  ],
   "offscreenText": "Travel, walks, festivals, plants, art, piano and plenty of late nights. A few of the things that shape how I see.",
   "gallery": [
     {
-      "title": "Travel the world",
-      "subtitle": "Egypt",
+      "image": "/img/uploads/plants.jpg",
+      "title": "Plants",
+      "subtitle": "A home full of green",
+      "shape": "portrait",
+      "focus": "center"
+    },
+    {
+      "image": "img/about/piano.jpg",
+      "title": "Piano",
+      "subtitle": "Music at home",
+      "shape": "square",
+      "focus": "center"
+    },
+    {
       "image": "img/about/giza.jpg",
+      "title": "Travel",
+      "subtitle": "The world",
       "shape": "wide",
       "focus": "bottom"
     },
     {
+      "image": "img/about/walk.jpg",
       "title": "Long walks",
       "subtitle": "Amsterdam and beyond",
-      "image": "img/about/walk.jpg",
-      "shape": "tall"
+      "shape": "tall",
+      "focus": "center"
     },
     {
+      "image": "img/about/aurora.jpg",
       "title": "Northern lights",
       "subtitle": "Travel",
-      "image": "img/about/aurora.jpg",
-      "shape": "portrait"
+      "shape": "portrait",
+      "focus": "center"
     },
     {
+      "image": "img/about/festival.jpg",
       "title": "Festivals",
       "subtitle": "Music and people",
-      "image": "img/about/festival.jpg",
-      "shape": "slim"
+      "shape": "slim",
+      "focus": "center"
     },
     {
-      "title": "Plants",
-      "subtitle": "A home full of green",
-      "image": "img/about/plants.jpg",
-      "shape": "portrait"
-    },
-    {
+      "image": "img/about/lina.jpg",
       "title": "Chasing landscapes",
       "subtitle": "Travel",
-      "image": "img/about/lina.jpg",
-      "shape": "wide"
+      "shape": "wide",
+      "focus": "center"
     },
     {
+      "image": "img/about/art.jpg",
       "title": "Art",
       "subtitle": "Painting with friends",
-      "image": "img/about/art.jpg",
-      "shape": "tall"
+      "shape": "tall",
+      "focus": "center"
     },
     {
-      "title": "Piano",
-      "subtitle": "Music at home",
-      "image": "img/about/piano.jpg",
-      "shape": "square"
-    },
-    {
+      "image": "img/about/desk.jpg",
       "title": "At my desk",
       "subtitle": "Where ideas take shape",
-      "image": "img/about/desk.jpg",
-      "shape": "portrait"
+      "shape": "portrait",
+      "focus": "center"
     }
   ]
 }
