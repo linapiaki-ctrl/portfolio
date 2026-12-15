@@ -845,6 +845,12 @@ html.snap .feat{scroll-snap-align:center}
 @media(max-width:860px){.feat{min-height:0}html.snap{scroll-snap-type:none}}
 .lens-hd{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:clamp(24px,3vw,44px);color:var(--mute);font-size:14px}
 .lens-hd b{font-weight:500;color:var(--ink)}
+.lens-hd.big{align-items:flex-end}.lens-hd.big b{font-size:clamp(30px,3.6vw,60px);letter-spacing:-.04em;line-height:1}
+.lens-hd.big sup{font-size:.3em;letter-spacing:0;color:var(--blue);vertical-align:top;position:relative;top:.35em;margin-left:.15em}
+#other{margin-top:clamp(90px,12vw,200px)}
+.hz-n{font-style:normal;font-weight:400;font-size:clamp(12px,1vw,15px);letter-spacing:0;color:var(--mute);margin-right:.7em;vertical-align:.15em}
+.lens-hd.big span{font-size:14px!important;letter-spacing:0!important;line-height:1.4;color:var(--mute)}.lens-hd.big{margin-bottom:clamp(28px,3.6vw,56px)}
+@media(hover:none),(max-width:860px){.lens-hd.big span{display:none}}
 /* other projects: abstract vertical cards, horizontal scroll once there are more */
 .hz{position:relative;border-top:1px solid var(--line);--av:calc(100svh - 62px - clamp(150px,19vh,190px))}
 .oth.hz{padding-block:0}
@@ -937,12 +943,13 @@ html.snap .feat{scroll-snap-align:center}
 .oth .txt p{max-width:30em;margin-bottom:16px}
 @media(max-width:860px){.oth-g{grid-template-columns:1fr}.oth-c:nth-child(2){margin-top:0}}
 .lens-l a{font-size:clamp(48px,9vw,164px)!important}
+@media(min-width:861px){.lens-l{padding-left:clamp(120px,22vw,420px)}}
 .oth .media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s;z-index:1}
 .oth .media.vplay video,.oth .media.vplay .mp-pl{opacity:1}
 
 </style>
 
-<section id="work" class="idx" aria-label="Selected work"><div class="wrap"><div class="lens-hd"><b>Selected work</b><span>Hover a name to peek inside</span></div><ul class="lens-l" id="lensL"></ul></div></section>
+<section id="work" class="idx" aria-label="Selected work"><div class="wrap"><div class="lens-hd big"><b>Selected work <sup>04</sup></b><span>Hover a name to peek inside</span></div><ul class="lens-l" id="lensL"></ul></div></section>
 <section id="other" class="oth hz" aria-label="Other projects"><div class="hz-pin"><div class="wrap"><div class="lens-hd"><b>Other projects</b></div></div><div class="hz-track" id="othG"></div></div></section>
 <main id="more" class="wrap" hidden>
   <div class="sh"><h2>More projects</h2><p>Product first, then brand and web</p></div>
@@ -1908,7 +1915,7 @@ function renderHome(){
   $('#feats').innerHTML=P.slice(3).map((p,i)=>`<article class="feat rv">${card(p)}
    <div class="txt"><div class="n"><b></b>${String(i+4).padStart(2,'0')}</div><h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p><div class="tags">${(p.tags||[]).map(t=>`<span>${esc(t)}</span>`).join('')}</div><a class="go" href="#${p.id}">View case study ${arrow}</a></div></article>`).join('');
   const HZ=[[46,.84,0],[46,.84,.16],[42,.9,.06],[36,.8,.16],[44,.95,.03]];
-  $('#othG').innerHTML=OP.map((p,i)=>{const [w,k,o]=HZ[i%HZ.length];return `<a class="hz-c mp-c" href="#${p.id}" data-cur style="--w:${w};--k:${k};--o:${o}" aria-label="${esc(p.title)} case study"><span class="hz-im mp-im"${p.coverBg?` style="background:${esc(p.coverBg)}"`:''}><img src="${esc(p.cover)}" alt="" loading="lazy"><video src="img/hover/${esc(p.id)}.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><b class="mp-pl" aria-hidden="true"></b></span><span class="mp-t"><strong>${esc(p.title)}</strong><small>${esc(p.subtitle||'')}</small></span></a>`}).join('');
+  $('#othG').innerHTML=OP.map((p,i)=>{const [w,k,o]=HZ[i%HZ.length];return `<a class="hz-c mp-c" href="#${p.id}" data-cur style="--w:${w};--k:${k};--o:${o}" aria-label="${esc(p.title)} case study"><span class="hz-im mp-im"${p.coverBg?` style="background:${esc(p.coverBg)}"`:''}><img src="${esc(p.cover)}" alt="" loading="lazy"><video src="img/hover/${esc(p.id)}.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><b class="mp-pl" aria-hidden="true"></b></span><span class="mp-t"><strong><i class="hz-n">${String(RP.length+i+1).padStart(2,'0')}</i>${esc(p.title)}</strong><small>${esc(p.subtitle||'')}</small></span></a>`}).join('');
   $('#other').hidden=!OP.length;
 }
 
@@ -2638,7 +2645,7 @@ function abxGallery(){const sec=$('#abx4');if(!sec)return;const tr=sec.querySele
    const fx=sr.left+sr.width/2+Math.sin(time*.6)*40,fy=vh*.48+Math.cos(time*.5)*30;
    const inIdx=ir.top<vh*.6&&ir.bottom>vh*.3;
    let tx,ty,ts,op=Math.min(1,p*4);
-   if(inIdx&&mx>-1000&&e>.98&&my>ir.top&&my<ir.bottom){tx=mx+(hov>=0?Math.min(460,vw*.3):0);ty=my;ts=hov>=0?Math.min(vw*.46,680):120}
+   if(inIdx&&mx>-1000&&e>.98&&my>ir.top&&my<ir.bottom){tx=mx+(hov>=0?Math.min(460,vw*.3):0);ty=my;ts=hov>=0?Math.min(vw*.46,680):120;if(hov>=0)tx=Math.min(tx,vw-ts*.5-24)}
    else{const lx=parseFloat(getComputedStyle(ix.querySelector('.wrap')).paddingLeft)+40,ly=Math.max(ir.top+20,60);tx=fx+(lx-fx)*e;ty=fy+(ly-fy)*e;ts=420+(70-420)*e}
    if(ir.bottom<vh*.55)op=Math.min(op,Math.max(0,(ir.bottom-vh*.2)/(vh*.35)));
    if(!init){x=tx;y=ty;s=ts;init=true;bl.classList.add('on')}
