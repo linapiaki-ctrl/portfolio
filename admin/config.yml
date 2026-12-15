@@ -62,8 +62,21 @@ collections:
         file: data/about.json
         format: json
         fields:
-          - { name: photo, label: "Your photo", widget: image, required: false }
-          - { name: lead, label: "Intro sentence", widget: text }
+          - { name: greeting, label: "Big hello at the top", widget: string, hint: "Shown next to the dot portrait, for example: Hi, I'm Lina." }
+          - { name: status, label: "Status next to the Amsterdam clock", widget: string, required: false }
+          - { name: intro, label: "Personal intro", widget: text, hint: "Write the word midnight somewhere and the night mode moon appears after it." }
+          - name: route
+            label: "Route from Athens to Amsterdam"
+            label_singular: Stop
+            hint: "The line draws through these stops in order. Six to eight stops look best."
+            widget: list
+            summary: "{{label}} · {{title}}"
+            fields:
+              - { name: label, label: "Year or place", widget: string }
+              - { name: title, label: Title, widget: string }
+              - { name: text, label: "Short text", widget: text, required: false }
+              - { name: photo, label: "Round photo (optional)", widget: image, required: false }
+          - { name: lead, label: "As a designer: intro sentence", widget: text }
           - name: paragraphs
             label: Paragraphs
             widget: list
@@ -104,3 +117,65 @@ collections:
             label: Capabilities
             widget: list
             field: { name: item, label: Capability, widget: string }
+          - { name: offscreenText, label: "Off screen: short text", widget: text, required: false }
+          - name: gallery
+            label: "Off screen photos"
+            label_singular: Photo
+            hint: "Drag to change the order. Photos show as blue dots and reveal their colour under the cursor."
+            widget: list
+            summary: "{{title}}"
+            fields:
+              - { name: image, label: Photo, widget: image }
+              - { name: title, label: Title, widget: string }
+              - { name: subtitle, label: "Small text", widget: string, required: false }
+              - name: shape
+                label: Shape
+                widget: select
+                default: portrait
+                options:
+                  - { label: "Tall (9:16)", value: tall }
+                  - { label: "Slim (2:3)", value: slim }
+                  - { label: "Portrait (3:4)", value: portrait }
+                  - { label: "Wide portrait (4:5)", value: wide }
+                  - { label: "Square", value: square }
+              - name: focus
+                label: "Keep in view"
+                widget: select
+                required: false
+                default: center
+                options:
+                  - { label: Top, value: top }
+                  - { label: Center, value: center }
+                  - { label: Bottom, value: bottom }
+      - name: contact
+        label: Contact page
+        file: data/contact.json
+        format: json
+        fields:
+          - { name: title, label: "Headline", widget: string }
+          - { name: highlight, label: "Headline words in blue", widget: string, required: false }
+          - { name: intro, label: "Text under the headline", widget: text }
+          - { name: availability, label: "Availability", widget: string }
+          - { name: location, label: "Location line", widget: string }
+          - name: help
+            label: "What can I help with? (choices)"
+            widget: list
+            field: { name: item, label: Choice, widget: string }
+          - name: budget
+            label: "Budget options"
+            widget: list
+            field: { name: item, label: Option, widget: string }
+          - name: timing
+            label: "Timing options"
+            widget: list
+            field: { name: item, label: Option, widget: string }
+          - name: links
+            label: "Social links"
+            label_singular: Link
+            widget: list
+            summary: "{{label}}"
+            fields:
+              - { name: label, label: Name, widget: string }
+              - { name: url, label: "Link", widget: string }
+          - { name: thanksTitle, label: "Thank you title", widget: string }
+          - { name: thanksText, label: "Thank you text", widget: string }

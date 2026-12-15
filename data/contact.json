@@ -1,0 +1,44 @@
+{
+  "title": "Let's make something",
+  "highlight": "people enjoy using.",
+  "intro": "Tell me a little about your project, your timing and what success looks like. I reply within two working days.",
+  "availability": "Open to freelance work",
+  "location": "Based in Amsterdam, working worldwide",
+  "help": [
+    "Product design",
+    "UX and UI",
+    "Brand identity",
+    "Website",
+    "Packaging",
+    "Something else"
+  ],
+  "budget": [
+    "Under €3k",
+    "€3k to €8k",
+    "€8k to €15k",
+    "€15k and more",
+    "Not sure yet"
+  ],
+  "timing": [
+    "As soon as possible",
+    "In the next 1 to 3 months",
+    "Later this year",
+    "Just exploring"
+  ],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/linapiaki/"
+    },
+    {
+      "label": "Behance",
+      "url": "https://www.behance.net/linapiaki"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/linapdzn/"
+    }
+  ],
+  "thanksTitle": "Thank you, message sent.",
+  "thanksText": "I'll get back to you within two working days."
+}

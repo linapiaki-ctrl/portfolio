@@ -1,5 +1,4 @@
 {
-  "photo": "img/about/lina.jpg",
   "lead": "I'm a digital and UI/UX product designer based in Amsterdam.",
   "paragraphs": [
     "I have a BSc in Technology of Graphic Arts from Athens University of Applied Sciences and an MSc in Digital Design from Hogeschool van Amsterdam. I've spent more than ten years working across branding, e-commerce, marketing and digital product design.",
@@ -63,5 +62,109 @@
     "Packaging",
     "Illustration",
     "Responsive websites"
+  ],
+  "greeting": "Hi, I'm Lina.",
+  "status": "Open to new roles and freelance work",
+  "intro": "Born in Greece, based in Amsterdam since 2018. When I'm not designing, you'll find me on long walks, at festivals, in galleries, behind a camera or looking after my plants. I play the piano, travel whenever I can, and I'm a true night owl: my best ideas tend to arrive after midnight.",
+  "route": [
+    {
+      "label": "Athens",
+      "title": "Where it started",
+      "text": "BSc in Technology of Graphic Arts."
+    },
+    {
+      "label": "2012",
+      "title": "Webolution",
+      "text": "Websites, e-commerce and booking platforms for Greek and international brands."
+    },
+    {
+      "label": "2018",
+      "title": "Moved to Amsterdam",
+      "text": "A new city that quickly became home."
+    },
+    {
+      "label": "2019",
+      "title": "MSc Digital Design",
+      "text": "Back in the classroom at the Amsterdam University of Applied Sciences, where Luna began."
+    },
+    {
+      "label": "2020",
+      "title": "Experiencegift",
+      "text": "The first designer on the team, growing with the product and the brands."
+    },
+    {
+      "label": "2024",
+      "title": "Design Lead",
+      "text": "Leading product, brand and UI/UX for four travel and gifting brands."
+    },
+    {
+      "label": "2026",
+      "title": "Freelance and micro1",
+      "text": "Client work, AI interface reviews and my own product case studies."
+    },
+    {
+      "label": "Today",
+      "title": "Amsterdam",
+      "text": "52°22′N 04°54′E. Open to new roles and projects.",
+      "photo": "img/about/portrait.jpg"
+    }
+  ],
+  "offscreenText": "Travel, walks, festivals, plants, art, piano and plenty of late nights. A few of the things that shape how I see.",
+  "gallery": [
+    {
+      "title": "Travel the world",
+      "subtitle": "Egypt",
+      "image": "img/about/giza.jpg",
+      "shape": "wide",
+      "focus": "bottom"
+    },
+    {
+      "title": "Long walks",
+      "subtitle": "Amsterdam and beyond",
+      "image": "img/about/walk.jpg",
+      "shape": "tall"
+    },
+    {
+      "title": "Northern lights",
+      "subtitle": "Travel",
+      "image": "img/about/aurora.jpg",
+      "shape": "portrait"
+    },
+    {
+      "title": "Festivals",
+      "subtitle": "Music and people",
+      "image": "img/about/festival.jpg",
+      "shape": "slim"
+    },
+    {
+      "title": "Plants",
+      "subtitle": "A home full of green",
+      "image": "img/about/plants.jpg",
+      "shape": "portrait"
+    },
+    {
+      "title": "Chasing landscapes",
+      "subtitle": "Travel",
+      "image": "img/about/lina.jpg",
+      "shape": "wide"
+    },
+    {
+      "title": "Art",
+      "subtitle": "Painting with friends",
+      "image": "img/about/art.jpg",
+      "shape": "tall"
+    },
+    {
+      "title": "Piano",
+      "subtitle": "Music at home",
+      "image": "img/about/piano.jpg",
+      "shape": "square"
+    },
+    {
+      "title": "At my desk",
+      "subtitle": "Where ideas take shape",
+      "image": "img/about/desk.jpg",
+      "shape": "portrait"
+    }
   ]
 }
