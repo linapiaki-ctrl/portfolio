@@ -1671,7 +1671,9 @@ html.snap .feat{scroll-snap-align:center}
 .ab2.rev{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.ab2.rev .ab2-h{order:2;text-align:right}.ab2.rev .ab2-h .lbl{justify-content:flex-end}
 .ab2-h{position:sticky;top:100px}
 .ab2-h h2{margin:0;font-size:clamp(44px,6.6vw,120px);font-weight:500;letter-spacing:-.055em;line-height:.92}
-.ab2-b .big{margin-bottom:28px}.ab2-b p.t{color:var(--mute);font-size:clamp(16px,1.25vw,19px);line-height:1.6;max-width:40em;margin:0 0 1em}.ab2-b .facts{margin-top:40px}
+.ab2-b .big{margin-bottom:28px;max-width:none}
+@media(min-width:861px){.ab2-b .big{font-size:clamp(26px,2.55vw,46px)}}
+@media(max-width:860px){.ab2-b .big br{display:none}}.ab2-b p.t{color:var(--mute);font-size:clamp(16px,1.25vw,19px);line-height:1.6;max-width:40em;margin:0 0 1em}.ab2-b .facts{margin-top:40px}
 .capx{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 0}
 .capx li{font-size:clamp(26px,3vw,54px);font-weight:500;letter-spacing:-.035em;line-height:1.15;transition:color .3s,opacity .7s,translate .8s cubic-bezier(.2,.8,.2,1)}
 .capx li::after{content:"";display:inline-block;width:.22em;height:.22em;border-radius:50%;background:var(--blue);margin:0 .5em;vertical-align:.18em}
@@ -2502,7 +2504,7 @@ function renderAbout(){
   const route=`<section class="rt" id="abx3" aria-label="From Athens to Amsterdam"><div class="rt-st"><div class="wrap rt-hd"><div class="lbl">The route</div><h2>From Athens<br>to Amsterdam</h2></div>
     <div class="rt-co" data-c="0">37°58′N<small>Athens · 23°43′E</small></div><div class="rt-co" data-c="1">52°22′N<small>Amsterdam · 04°54′E</small></div>
     <svg aria-hidden="true"><path class="ghost"/><path class="ln"/><g class="sds"></g><circle class="hdr" r="9"/><circle class="hd" r="7"/></svg><div class="rt-lbs"></div></div></section>`;
-  const designer=`<section class="wrap ab2">${big('As a designer','Work')}<div class="ab2-b"><p class="big">${esc(A.lead||'')}</p>${(A.paragraphs||[]).map(t=>`<p class="t">${esc(t)}</p>`).join('')}<div class="facts">${facts}</div></div></section>`;
+  const designer=`<section class="wrap ab2">${big('As a designer','Work')}<div class="ab2-b"><p class="big">${esc(A.lead||'').replace(/\n/g,'<br>')}</p>${(A.paragraphs||[]).map(t=>`<p class="t">${esc(t)}</p>`).join('')}<div class="facts">${facts}</div></div></section>`;
   const exp=(A.experience||[]).length?`<section class="wrap ab2 rev">${big('Experience','Where I have worked')}<div class="ab2-b">${xul(A.experience)}</div></section>`:'';
   const edu=(A.education||[]).length?`<section class="wrap ab2">${big('Education','Where I studied')}<div class="ab2-b">${xul(A.education)}</div></section>`:'';
   const caps=(A.capabilities||[]).length?`<section class="wrap ab2 rev">${big('What I do','Capabilities')}<div class="ab2-b"><ul class="capx">${A.capabilities.map((c,i)=>`<li class="rv" style="transition-delay:${i*40}ms">${esc(c)}</li>`).join('')}</ul></div></section>`:'';

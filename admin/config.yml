@@ -4,8 +4,8 @@ backend:
   name: github
   repo: linapiaki-ctrl/portfolio
   branch: main
-  # Saving does not put the site online. Press "Publish Changes" when you are ready.
-  skip_ci: true
+  # Every save goes live on Cloudflare within about a minute.
+  skip_ci: false
 
 media_folder: img/uploads
 public_folder: img/uploads
@@ -76,7 +76,7 @@ collections:
               - { name: title, label: Title, widget: string }
               - { name: text, label: "Short text", widget: text, required: false }
               - { name: photo, label: "Round photo (optional)", widget: image, required: false }
-          - { name: lead, label: "As a designer: intro sentence", widget: text }
+          - { name: lead, label: "As a designer: intro sentence", widget: text, hint: "Press Enter where you want the line to break." }
           - name: paragraphs
             label: Paragraphs
             widget: list
